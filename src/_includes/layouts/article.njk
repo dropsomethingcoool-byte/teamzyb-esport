@@ -1,0 +1,37 @@
+---
+layout: base.njk
+navActive: blog
+---
+
+  <div class="breadcrumb">
+    <a href="/">Accueil</a><span class="sep">›</span><a href="/blog/">Actus</a><span class="sep">›</span>{{ breadcrumb }}
+  </div>
+
+  <article class="article-content" style="padding-bottom: 60px;">
+    <div class="article-header">
+      <span class="category-tag">{{ category }}</span>
+      <h1>{{ articleTitle }}</h1>
+      <div class="article-meta">
+        <span>{{ displayDate }}</span>
+        <span>par ZYB Esport</span>
+      </div>
+    </div>
+    <div class="article-body">
+      {{ content | safe }}
+    </div>
+  </article>
+
+  {% if related %}
+  <div class="related-articles">
+    <h3>Articles liés</h3>
+    <div class="related-grid">
+      {% for item in related %}
+      <a href="{{ item.url }}" class="related-card">
+        <div class="related-category">{{ item.category }}</div>
+        <div class="related-title">{{ item.title }}</div>
+        <div class="related-date">{{ item.date }}</div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  {% if canonical %}<link rel="canonical" href="{{ canonical }}">{% endif %}
+  {% if ogTitle %}
+  <meta property="og:title" content="{{ ogTitle }}">
+  <meta property="og:description" content="{{ ogDescription }}">
+  {% if ogUrl %}<meta property="og:url" content="{{ ogUrl }}">{% endif %}
+  <meta property="og:type" content="{{ ogType | default('website') }}">
+  {% if ogSiteName %}<meta property="og:site_name" content="{{ ogSiteName }}">{% endif %}
+  {% endif %}
+  {% if twitterCard %}
+  <meta name="twitter:card" content="{{ twitterCard }}">
+  <meta name="twitter:site" content="@ZYB_Esport">
+  {% endif %}
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="icon" href="/assets/images/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  {% if schema %}
+  <script type="application/ld+json">
+  {{ schema | safe }}
+  </script>
+  {% endif %}
+</head>
+<body>
+
+  {% include "partials/nav.njk" %}
+
+  {{ content | safe }}
+
+  {% include "partials/footer.njk" %}
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

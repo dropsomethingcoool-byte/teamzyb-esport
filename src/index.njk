@@ -1,0 +1,282 @@
+---
+layout: base.njk
+title: "ZYB Esport - Équipe League of Legends LFL Spring 2026"
+description: "ZYB Esport, équipe compétitive française League of Legends fondée par Nisqy. Roster LFL Spring 2026 : Wao, Manaty, Nisqy, Jezu, Riippp. Résultats, calendrier et maillot officiel."
+navActive: "accueil"
+canonical: "https://teamzyb-esport.lol/"
+ogTitle: "ZYB Esport - Équipe League of Legends LFL Spring 2026"
+ogDescription: "Équipe compétitive française LoL fondée par Nisqy. Suivez ZYB en LFL Spring 2026 : roster, calendrier des matchs et résultats en direct."
+ogUrl: "https://teamzyb-esport.lol/"
+ogType: "website"
+ogSiteName: "ZYB Esport"
+twitterCard: "summary_large_image"
+schema: |
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsTeam",
+    "name": "ZYB Esport",
+    "url": "https://teamzyb-esport.lol/",
+    "sport": "League of Legends",
+    "coach": {"@type": "Person", "name": "Yasin Dincer", "alternateName": "Nisqy"},
+    "memberOf": {"@type": "SportsOrganization", "name": "LFL"},
+    "foundingDate": "2025-11",
+    "sameAs": ["https://x.com/ZYB_Esport", "https://twitch.tv/zyblol"]
+  }
+---
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">LFL Spring 2026</div>
+      <h1><span class="highlight">ZYB</span> ESPORT</h1>
+      <p>Équipe compétitive française sur League of Legends, fondée par Nisqy. La LFL Spring 2026 commence aujourd'hui ! Suivez nos matchs en direct sur <a href="https://www.twitch.tv/otplol_" target="_blank" style="color: var(--cyan);">OTP Twitch</a>.</p>
+      <div class="hero-buttons">
+        <a href="/calendrier/" class="btn btn-primary">Calendrier des matchs</a>
+        <a href="/equipe/" class="btn btn-secondary">Découvrir l'équipe</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item fade-in">
+          <h3>LFL Spring</h3>
+          <p>Saison en cours</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3>10</h3>
+          <p>Équipes</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3>3e</h3>
+          <p>Spring Dawn</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3 id="stat-rank">Ce soir</h3>
+          <p>1er match LFL</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Next Match -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">Prochain Match</h2>
+      <div class="matches-list" id="latest-matches">
+        <div class="match-card upcoming fade-in" style="border: 1px solid var(--gold); background: rgba(200, 155, 60, 0.05);">
+          <div class="match-teams">
+            <div class="match-team">
+              <div class="team-logo-sm">IJC</div>
+              <span>Ici Japon Corp.</span>
+            </div>
+            <div class="match-score" style="color: var(--gold);">VS</div>
+            <div class="match-team home">
+              <span>ZYB</span>
+              <div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div>
+            </div>
+          </div>
+          <div class="match-meta">
+            <div class="tournament">LFL Spring 2026 — Semaine 1</div>
+            <div class="date">8 Avr 2026 &bull; 20h00 &bull; <a href="https://www.twitch.tv/otplol_" target="_blank" style="color: var(--cyan);">Regarder sur OTP</a></div>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-title fade-in" style="margin-top: 50px;">Derniers Résultats <span class="text-gold">Spring Dawn</span></h2>
+      <div class="matches-list">
+        <div class="match-card win fade-in">
+          <div class="match-teams">
+            <div class="match-team home">
+              <span>ZYB</span>
+              <div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div>
+            </div>
+            <div class="match-score">FF:W</div>
+            <div class="match-team">
+              <div class="team-logo-sm">KCB</div>
+              <span>KC Blue Stars</span>
+            </div>
+          </div>
+          <div class="match-meta">
+            <div class="tournament">Spring Dawn — Playoffs</div>
+            <div class="date">2 Avr 2026</div>
+          </div>
+        </div>
+        <div class="match-card loss fade-in">
+          <div class="match-teams">
+            <div class="match-team home">
+              <span>ZYB</span>
+              <div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div>
+            </div>
+            <div class="match-score">1 - 2</div>
+            <div class="match-team">
+              <div class="team-logo-sm">PC</div>
+              <span>Project Conquerors</span>
+            </div>
+          </div>
+          <div class="match-meta">
+            <div class="tournament">Spring Dawn — Playoffs</div>
+            <div class="date">1 Avr 2026</div>
+          </div>
+        </div>
+        <div class="match-card win fade-in">
+          <div class="match-teams">
+            <div class="match-team home">
+              <span>ZYB</span>
+              <div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div>
+            </div>
+            <div class="match-score">2 - 1</div>
+            <div class="match-team">
+              <div class="team-logo-sm">CLD</div>
+              <span>Caldya Esport</span>
+            </div>
+          </div>
+          <div class="match-meta">
+            <div class="tournament">Spring Dawn — Playoffs</div>
+            <div class="date">26 Mar 2026</div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 30px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+        <a href="/resultats/" class="btn btn-primary btn-sm">Résultats LFL Spring →</a>
+        <a href="/archives/" class="btn btn-secondary btn-sm">Voir les archives →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Players Preview -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <h2 class="section-title fade-in">Notre Roster</h2>
+      <div class="players-grid" id="home-players">
+        <div class="player-card fade-in">
+          <div class="player-avatar">
+            <img src="/assets/images/players/wao.webp" alt="Wao - Top Laner ZYB Esport" width="400" height="321" loading="lazy">
+            <span class="role-badge">Top</span>
+          </div>
+          <div class="player-info">
+            <div class="player-name">Wao</div>
+            <div class="player-real-name">Wao Dai</div>
+            <div class="player-role">Top Laner</div>
+          </div>
+        </div>
+        <div class="player-card fade-in">
+          <div class="player-avatar">
+            <img src="/assets/images/players/manaty.webp" alt="Manaty - Jungler ZYB Esport" width="400" height="399" loading="lazy">
+            <span class="role-badge">Jungle</span>
+          </div>
+          <div class="player-info">
+            <div class="player-name">Manaty</div>
+            <div class="player-real-name">Stéphane Dimier</div>
+            <div class="player-role">Jungler</div>
+          </div>
+        </div>
+        <div class="player-card fade-in">
+          <div class="player-avatar">
+            <img src="/assets/images/players/nisqy.webp" alt="Nisqy - Mid Laner ZYB Esport" width="400" height="317" loading="lazy">
+            <span class="role-badge">Mid</span>
+          </div>
+          <div class="player-info">
+            <div class="player-name">Nisqy</div>
+            <div class="player-real-name">Yasin Dincer</div>
+            <div class="player-role">Mid Laner</div>
+          </div>
+        </div>
+        <div class="player-card fade-in">
+          <div class="player-avatar">
+            <img src="/assets/images/players/jezu.webp" alt="Jezu - AD Carry ZYB Esport" width="400" height="400" loading="lazy">
+            <span class="role-badge">ADC</span>
+          </div>
+          <div class="player-info">
+            <div class="player-name">Jezu</div>
+            <div class="player-real-name">Jean Massol</div>
+            <div class="player-role">AD Carry</div>
+          </div>
+        </div>
+        <div class="player-card fade-in">
+          <div class="player-avatar">
+            <img src="/assets/images/players/ripp.webp" alt="Riippp - Support ZYB Esport" width="400" height="266" loading="lazy">
+            <span class="role-badge">Support</span>
+          </div>
+          <div class="player-info">
+            <div class="player-name">Riippp</div>
+            <div class="player-real-name">Arnaud Mesmin</div>
+            <div class="player-role">Support</div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="/equipe/" class="btn btn-primary btn-sm">Voir les profils complets →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Maillot CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner fade-in">
+        <div class="cta-banner-text">
+          <h3>Maillot officiel ZYB 2026</h3>
+          <p>Le design d'ArtsOfHorus a ete choisi par la communaute. Le maillot est en production et sera porte en <a href="/calendrier/">LFL Spring 2026</a>.</p>
+        </div>
+        <a href="/maillot/" class="btn btn-primary btn-sm">Voir le maillot ZYB →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">Dernières Actus</h2>
+      <div class="blog-grid" id="home-news">
+        <div class="card blog-card fade-in">
+          <div class="card-image">
+            <span class="placeholder-icon">⚔️</span>
+            <span class="category-tag">Résultats</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date">8 Avr 2026</div>
+            <h3 class="card-title"><a href="/blog/zyb-vs-ici-japon-premier-match/">ZYB vs Ici Japon Corp. : premier match ce soir</a></h3>
+            <p class="card-excerpt">Premier match de ZYB en <a href="/calendrier/">LFL Spring 2026</a> ce soir a 20h contre Ici Japon Corp. A suivre en direct sur <a href="https://www.twitch.tv/otplol_" target="_blank">OTP Twitch</a>.</p>
+          </div>
+          <div class="card-footer">
+            <a href="/blog/zyb-vs-ici-japon-premier-match/" class="read-more text-cyan">Lire la suite →</a>
+          </div>
+        </div>
+        <div class="card blog-card fade-in">
+          <div class="card-image">
+            <span class="placeholder-icon">🏆</span>
+            <span class="category-tag">Annonce</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date">7 Avr 2026</div>
+            <h3 class="card-title"><a href="/blog/lfl-spring-2026-zyb-de-retour/">La LFL Spring 2026 reprend : ZYB au rendez-vous</a></h3>
+            <p class="card-excerpt">10 equipes, un objectif : les playoffs et l'<a href="/resultats/">EMEA Masters</a>. ZYB est pret avec <a href="/equipe/">Wao, Manaty, Nisqy, Jezu et Riippp</a>.</p>
+          </div>
+          <div class="card-footer">
+            <a href="/blog/lfl-spring-2026-zyb-de-retour/" class="read-more text-cyan">Lire la suite →</a>
+          </div>
+        </div>
+        <div class="card blog-card fade-in">
+          <div class="card-image">
+            <span class="placeholder-icon">👕</span>
+            <span class="category-tag">Maillot</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date">5 Avr 2026</div>
+            <h3 class="card-title"><a href="/blog/maillot-officiel-artsofhorus/">Maillot officiel ZYB : le design d'ArtsOfHorus choisi</a></h3>
+            <p class="card-excerpt">Le <a href="/maillot/">maillot officiel ZYB</a> a ete choisi par la communaute. 41 designs, 1100 votes : ArtsOfHorus remporte le concours.</p>
+          </div>
+          <div class="card-footer">
+            <a href="/blog/maillot-officiel-artsofhorus/" class="read-more text-cyan">Lire la suite →</a>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 30px;">
+        <a href="/blog/" class="btn btn-secondary btn-sm">Toutes les actus →</a>
+      </div>
+    </div>
+  </section>
