@@ -30,7 +30,7 @@ schema: |
     <div class="hero-content">
       <div class="hero-badge">LFL Spring 2026</div>
       <h1><span class="highlight">ZYB</span> ESPORT</h1>
-      <p>Équipe compétitive française sur League of Legends, fondée par Nisqy. La LFL Spring 2026 commence aujourd'hui ! Suivez nos matchs en direct sur <a href="https://www.twitch.tv/otplol_" target="_blank" style="color: var(--cyan);">OTP Twitch</a>.</p>
+      <p>Équipe compétitive française sur League of Legends, fondée par Nisqy. La LFL Spring 2026 est lancée — victoire 1-0 pour le premier match ! Suivez nos matchs en direct sur <a href="https://www.twitch.tv/otplol_" target="_blank" style="color: var(--cyan);">OTP Twitch</a>.</p>
       <div class="hero-buttons">
         <a href="/calendrier/" class="btn btn-primary">Calendrier des matchs</a>
         <a href="/equipe/" class="btn btn-secondary">Découvrir l'équipe</a>
@@ -51,12 +51,12 @@ schema: |
           <p>Équipes</p>
         </div>
         <div class="stat-item fade-in">
-          <h3>3e</h3>
-          <p>Spring Dawn</p>
+          <h3>1</h3>
+          <p>Victoire</p>
         </div>
         <div class="stat-item fade-in">
-          <h3 id="stat-rank">Ce soir</h3>
-          <p>1er match LFL</p>
+          <h3>0</h3>
+          <p>Défaite</p>
         </div>
       </div>
     </div>
@@ -69,74 +69,40 @@ schema: |
       <div class="matches-list" id="latest-matches">
         <div class="match-card upcoming fade-in" style="border: 1px solid var(--gold); background: rgba(200, 155, 60, 0.05);">
           <div class="match-teams">
-            <div class="match-team">
-              <div class="team-logo-sm">IJC</div>
-              <span>Ici Japon Corp.</span>
-            </div>
-            <div class="match-score" style="color: var(--gold);">VS</div>
             <div class="match-team home">
               <span>ZYB</span>
               <div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div>
+            </div>
+            <div class="match-score" style="color: var(--gold);">VS</div>
+            <div class="match-team">
+              <div class="team-logo-sm">SLY</div>
+              <span>Solary</span>
             </div>
           </div>
           <div class="match-meta">
             <div class="tournament">LFL Spring 2026 — Semaine 1</div>
-            <div class="date">8 Avr 2026 &bull; 20h00 &bull; <a href="https://www.twitch.tv/otplol_" target="_blank" style="color: var(--cyan);">Regarder sur OTP</a></div>
+            <div class="date">9 Avr 2026 &bull; 19h00 &bull; <a href="https://www.twitch.tv/otplol_" target="_blank" style="color: var(--cyan);">Regarder sur OTP</a></div>
           </div>
         </div>
       </div>
 
-      <h2 class="section-title fade-in" style="margin-top: 50px;">Derniers Résultats <span class="text-gold">Spring Dawn</span></h2>
+      <h2 class="section-title fade-in" style="margin-top: 50px;">Derniers Résultats <span class="text-gold">LFL Spring</span></h2>
       <div class="matches-list">
         <div class="match-card win fade-in">
           <div class="match-teams">
+            <div class="match-team">
+              <div class="team-logo-sm">IJC</div>
+              <span>Ici Japon Corp.</span>
+            </div>
+            <div class="match-score">0 - 1</div>
             <div class="match-team home">
               <span>ZYB</span>
               <div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div>
             </div>
-            <div class="match-score">FF:W</div>
-            <div class="match-team">
-              <div class="team-logo-sm">KCB</div>
-              <span>KC Blue Stars</span>
-            </div>
           </div>
           <div class="match-meta">
-            <div class="tournament">Spring Dawn — Playoffs</div>
-            <div class="date">2 Avr 2026</div>
-          </div>
-        </div>
-        <div class="match-card loss fade-in">
-          <div class="match-teams">
-            <div class="match-team home">
-              <span>ZYB</span>
-              <div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div>
-            </div>
-            <div class="match-score">1 - 2</div>
-            <div class="match-team">
-              <div class="team-logo-sm">PC</div>
-              <span>Project Conquerors</span>
-            </div>
-          </div>
-          <div class="match-meta">
-            <div class="tournament">Spring Dawn — Playoffs</div>
-            <div class="date">1 Avr 2026</div>
-          </div>
-        </div>
-        <div class="match-card win fade-in">
-          <div class="match-teams">
-            <div class="match-team home">
-              <span>ZYB</span>
-              <div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div>
-            </div>
-            <div class="match-score">2 - 1</div>
-            <div class="match-team">
-              <div class="team-logo-sm">CLD</div>
-              <span>Caldya Esport</span>
-            </div>
-          </div>
-          <div class="match-meta">
-            <div class="tournament">Spring Dawn — Playoffs</div>
-            <div class="date">26 Mar 2026</div>
+            <div class="tournament">LFL Spring — Semaine 1</div>
+            <div class="date">8 Avr 2026</div>
           </div>
         </div>
       </div>
@@ -234,13 +200,27 @@ schema: |
       <div class="blog-grid" id="home-news">
         <div class="card blog-card fade-in">
           <div class="card-image">
+            <span class="placeholder-icon">✅</span>
+            <span class="category-tag">Résultats</span>
+          </div>
+          <div class="card-body">
+            <div class="card-date">8 Avr 2026</div>
+            <h3 class="card-title"><a href="/blog/zyb-vs-ici-japon-victoire-lfl-spring/">ZYB bat Ici Japon Corp. 1-0 : debut victorieux</a></h3>
+            <p class="card-excerpt">Victoire de ZYB pour le premier match de <a href="/calendrier/">LFL Spring 2026</a> ! 1-0 en 31 minutes contre Ici Japon Corp. <a href="/resultats/">Classement</a>.</p>
+          </div>
+          <div class="card-footer">
+            <a href="/blog/zyb-vs-ici-japon-victoire-lfl-spring/" class="read-more text-cyan">Lire la suite →</a>
+          </div>
+        </div>
+        <div class="card blog-card fade-in">
+          <div class="card-image">
             <span class="placeholder-icon">⚔️</span>
             <span class="category-tag">Résultats</span>
           </div>
           <div class="card-body">
             <div class="card-date">8 Avr 2026</div>
             <h3 class="card-title"><a href="/blog/zyb-vs-ici-japon-premier-match/">ZYB vs Ici Japon Corp. : premier match ce soir</a></h3>
-            <p class="card-excerpt">Premier match de ZYB en <a href="/calendrier/">LFL Spring 2026</a> ce soir a 20h contre Ici Japon Corp. A suivre en direct sur <a href="https://www.twitch.tv/otplol_" target="_blank">OTP Twitch</a>.</p>
+            <p class="card-excerpt">Premier match de ZYB en <a href="/calendrier/">LFL Spring 2026</a> ce soir a 20h contre Ici Japon Corp.</p>
           </div>
           <div class="card-footer">
             <a href="/blog/zyb-vs-ici-japon-premier-match/" class="read-more text-cyan">Lire la suite →</a>
@@ -258,20 +238,6 @@ schema: |
           </div>
           <div class="card-footer">
             <a href="/blog/lfl-spring-2026-zyb-de-retour/" class="read-more text-cyan">Lire la suite →</a>
-          </div>
-        </div>
-        <div class="card blog-card fade-in">
-          <div class="card-image">
-            <span class="placeholder-icon">👕</span>
-            <span class="category-tag">Maillot</span>
-          </div>
-          <div class="card-body">
-            <div class="card-date">5 Avr 2026</div>
-            <h3 class="card-title"><a href="/blog/maillot-officiel-artsofhorus/">Maillot officiel ZYB : le design d'ArtsOfHorus choisi</a></h3>
-            <p class="card-excerpt">Le <a href="/maillot/">maillot officiel ZYB</a> a ete choisi par la communaute. 41 designs, 1100 votes : ArtsOfHorus remporte le concours.</p>
-          </div>
-          <div class="card-footer">
-            <a href="/blog/maillot-officiel-artsofhorus/" class="read-more text-cyan">Lire la suite →</a>
           </div>
         </div>
       </div>
