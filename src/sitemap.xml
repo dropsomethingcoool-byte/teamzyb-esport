@@ -2,39 +2,74 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://teamzyb-esport.lol/</loc>
-    <lastmod>2026-04-09</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-05-12</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/equipe/</loc>
-    <lastmod>2026-04-08</lastmod>
+    <lastmod>2026-05-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/resultats/</loc>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-05-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/calendrier/</loc>
-    <lastmod>2026-04-09</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-05-12</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/maillot/</loc>
-    <lastmod>2026-04-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-05-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/blog/</loc>
-    <lastmod>2026-04-09</lastmod>
+    <lastmod>2026-05-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <!-- Preview LB R1 vs Vitality.Bee (12 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-vitality-bee-preview-lb-playoffs/</loc>
+    <lastmod>2026-05-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <!-- Nisqy coach rumeur (12 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/nisqy-rumeur-coach-projet-stream/</loc>
+    <lastmod>2026-05-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Stend roster move (8 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/stend-remplace-ripp-support/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <!-- ZYB 0-2 Solary playoffs QF (8 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-solary-defaite-quart-playoffs-lfl-spring/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <!-- Playoffs article (6 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-en-playoffs-lfl-spring-2026/</loc>
+    <lastmod>2026-05-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/archives/</loc>
@@ -54,7 +89,126 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
-  <!-- New articles -->
+  <!-- Maillot officiel reveal (29 Apr 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/maillot-officiel-zyb-2026-reveal/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Week 4 / End of regular season articles (1-2 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/avenir-zyb-summer-split-2026/</loc>
+    <lastmod>2026-05-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/bilan-phase-reguliere-lfl-spring-2026/</loc>
+    <lastmod>2026-05-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-elimine-playoffs-lfl-spring-2026/</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-solary-defaite-finale-lfl-spring/</loc>
+    <lastmod>2026-05-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/preview-week-4-lfl-spring-2026/</loc>
+    <lastmod>2026-04-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <!-- Week 3 articles (22-23 Apr) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-karmine-corp-blue-defaite-lfl-spring/</loc>
+    <lastmod>2026-04-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-esprit-shonen-defaite-lfl-spring/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Week 2 articles (15-17 Apr) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/bilan-week-2-lfl-spring-2026/</loc>
+    <lastmod>2026-04-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/preview-week-3-lfl-spring-2026/</loc>
+    <lastmod>2026-04-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-joblife-defaite-lfl-spring/</loc>
+    <lastmod>2026-04-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-tln-pirates-victoire-lfl-spring/</loc>
+    <lastmod>2026-04-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Week 1 articles (10 Apr) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/bilan-week-1-lfl-spring-2026/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-skillcamp-victoire-lfl-spring/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/jezu-performance-monstre-skillcamp/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/preview-week-2-lfl-spring-2026/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/maillot-zyb-bientot-disponible/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-vitality-bee-defaite-lfl-spring/</loc>
+    <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-skillcamp-preview-semaine-1/</loc>
+    <lastmod>2026-04-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- Earlier articles -->
   <url>
     <loc>https://teamzyb-esport.lol/blog/zyb-vs-ici-japon-victoire-lfl-spring/</loc>
     <lastmod>2026-04-09</lastmod>
