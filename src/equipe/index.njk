@@ -1,11 +1,11 @@
 ---
 layout: base.njk
-title: "Roster LFL Spring 2026 Playoffs - L'Équipe ZYB Esport"
-description: "Roster officiel de ZYB Esport pour les playoffs LFL Spring 2026 : Wao (Top), Manaty (Jungle), Nisqy (Mid), Jezu (ADC), Stend (Support). Profils, streams Twitch et réseaux."
+title: "Roster LFL Summer 2026 — L'Équipe ZYB Esport"
+description: "Roster ZYB Esport pour le LFL Summer Split 2026 : Adam (Top), Manaty (Jungle), Saken (Mid), Jezu (ADC), Riippp (Support), Nisqy coach principal. Profils, streams Twitch et réseaux."
 navActive: "equipe"
 canonical: "https://teamzyb-esport.lol/equipe/"
-ogTitle: "Roster LFL Spring 2026 Playoffs - ZYB Esport"
-ogDescription: "Les 5 joueurs de ZYB Esport pour les playoffs LFL Spring 2026 : Wao, Manaty, Nisqy, Jezu et Stend (nouveau support)."
+ogTitle: "Roster LFL Summer 2026 — ZYB Esport"
+ogDescription: "Les joueurs de ZYB Esport en LFL Summer 2026 : Adam, Manaty, Saken, Jezu, Riippp, Nisqy coach. Refonte majeure du roster après le Spring Split."
 ogUrl: "https://teamzyb-esport.lol/equipe/"
 ogType: "website"
 ogSiteName: "ZYB Esport"
@@ -18,12 +18,13 @@ schema: |
     "url": "https://teamzyb-esport.lol/equipe/",
     "sport": "League of Legends",
     "memberOf": {"@type": "SportsOrganization", "name": "LFL - Ligue Française de League of Legends"},
+    "coach": {"@type": "Person", "name": "Yasin Dincer", "alternateName": "Nisqy"},
     "athlete": [
-      {"@type": "Person", "name": "Wao Dai", "alternateName": "Wao"},
+      {"@type": "Person", "name": "Adam Maanane", "alternateName": "Adam"},
       {"@type": "Person", "name": "Stephane Dimier", "alternateName": "Manaty"},
-      {"@type": "Person", "name": "Yasin Dincer", "alternateName": "Nisqy"},
+      {"@type": "Person", "name": "Lucas Fayard", "alternateName": "Saken"},
       {"@type": "Person", "name": "Jean Massol", "alternateName": "Jezu"},
-      {"@type": "Person", "name": "Stend", "alternateName": "Stend"}
+      {"@type": "Person", "name": "Riippp", "alternateName": "Riippp"}
     ]
   }
 ---
@@ -32,30 +33,35 @@ schema: |
   <div class="page-header">
     <div class="container">
       <h1>Notre <span class="text-gold">Équipe</span></h1>
-      <p>Le roster ZYB Esport pour la LFL Spring 2026</p>
+      <p>Le roster ZYB Esport pour le LFL Summer Split 2026</p>
     </div>
   </div>
+
+  <section class="section" style="padding-top: 30px; padding-bottom: 0;">
+    <div class="container" style="max-width: 900px;">
+      <div class="update-banner" style="border-color: var(--gold); background: rgba(200, 155, 60, 0.10);">
+        🟡 <strong>Nouveau roster Summer Split 2026</strong> &bull; <strong>Adam</strong> (Top) et <strong>Saken</strong> (Mid) signent &bull; <strong>Nisqy</strong> devient coach principal &bull; <a href="/blog/mercato-adam-saken-nisqy-coach-summer-2026/" style="color: var(--gold);">lire l'annonce mercato →</a>
+      </div>
+    </div>
+  </section>
 
   <!-- Players Section -->
   <section class="section">
     <div class="container">
-      <h2 class="section-title fade-in">Roster Principal</h2>
+      <h2 class="section-title fade-in">Roster <span class="text-gold">Summer 2026</span></h2>
       <div class="players-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
 
-        <!-- Wao - Top -->
+        <!-- Adam - Top -->
         <div class="player-card fade-in">
           <div class="player-avatar">
-            <img src="/assets/images/players/wao.webp" alt="Wao - Top Laner ZYB Esport" width="400" height="321" loading="lazy">
+            <img src="/assets/images/players/adam.webp" alt="Adam - Top Laner ZYB Esport" width="400" height="370" loading="lazy">
             <span class="role-badge">Top</span>
           </div>
           <div class="player-info">
-            <div class="player-name">Wao</div>
-            <div class="player-real-name">Wao Dai</div>
-            <div class="player-role">Top Laner</div>
-            <div class="player-links">
-              <a href="https://twitch.tv/waolol" target="_blank" class="twitch" title="Twitch">📺</a>
-              <a href="https://x.com/Waolol" target="_blank" title="Twitter/X">𝕏</a>
-            </div>
+            <div class="player-name"><a href="/equipe/adam-zyb/" style="color: inherit; text-decoration: none;">Adam</a></div>
+            <div class="player-real-name">Adam Maanane</div>
+            <div class="player-role">Top Laner · Recruté Summer 2026</div>
+            <a href="/equipe/adam-zyb/" class="btn-secondary" style="display: inline-block; margin-top: 14px; padding: 6px 14px; font-size: 0.85rem;">Profil d'Adam →</a>
           </div>
         </div>
 
@@ -66,29 +72,27 @@ schema: |
             <span class="role-badge">Jungle</span>
           </div>
           <div class="player-info">
-            <div class="player-name">Manaty</div>
+            <div class="player-name"><a href="/equipe/manaty-zyb/" style="color: inherit; text-decoration: none;">Manaty</a></div>
             <div class="player-real-name">Stéphane Dimier</div>
             <div class="player-role">Jungler</div>
             <div class="player-links">
               <a href="https://twitch.tv/manatylol" target="_blank" class="twitch" title="Twitch">📺</a>
             </div>
+            <a href="/equipe/manaty-zyb/" class="btn-secondary" style="display: inline-block; margin-top: 14px; padding: 6px 14px; font-size: 0.85rem;">Profil de Manaty →</a>
           </div>
         </div>
 
-        <!-- Nisqy - Mid -->
+        <!-- Saken - Mid -->
         <div class="player-card fade-in">
           <div class="player-avatar">
-            <img src="/assets/images/players/nisqy.webp" alt="Nisqy - Mid Laner et fondateur ZYB Esport" width="400" height="317" loading="lazy">
+            <img src="/assets/images/players/saken.webp" alt="Saken - Mid Laner ZYB Esport" width="400" height="527" loading="lazy">
             <span class="role-badge">Mid</span>
           </div>
           <div class="player-info">
-            <div class="player-name">Nisqy</div>
-            <div class="player-real-name">Yasin Dincer</div>
-            <div class="player-role">Mid Laner &middot; Fondateur</div>
-            <div class="player-links">
-              <a href="https://twitch.tv/nisqyy" target="_blank" class="twitch" title="Twitch">📺</a>
-              <a href="https://x.com/Nisqy" target="_blank" title="Twitter/X">𝕏</a>
-            </div>
+            <div class="player-name"><a href="/equipe/saken-zyb/" style="color: inherit; text-decoration: none;">Saken</a></div>
+            <div class="player-real-name">Lucas Fayard</div>
+            <div class="player-role">Mid Laner · Recruté Summer 2026</div>
+            <a href="/equipe/saken-zyb/" class="btn-secondary" style="display: inline-block; margin-top: 14px; padding: 6px 14px; font-size: 0.85rem;">Profil de Saken →</a>
           </div>
         </div>
 
@@ -99,29 +103,45 @@ schema: |
             <span class="role-badge">ADC</span>
           </div>
           <div class="player-info">
-            <div class="player-name">Jezu</div>
+            <div class="player-name"><a href="/equipe/jezu-zyb/" style="color: inherit; text-decoration: none;">Jezu</a></div>
             <div class="player-real-name">Jean Massol</div>
             <div class="player-role">AD Carry</div>
             <div class="player-links">
               <a href="https://twitch.tv/jezu_lol" target="_blank" class="twitch" title="Twitch">📺</a>
               <a href="https://x.com/Jezu_lol" target="_blank" title="Twitter/X">𝕏</a>
             </div>
+            <a href="/equipe/jezu-zyb/" class="btn-secondary" style="display: inline-block; margin-top: 14px; padding: 6px 14px; font-size: 0.85rem;">Profil de Jezu →</a>
           </div>
         </div>
 
-        <!-- Stend - Support -->
+        <!-- Riippp - Support -->
         <div class="player-card fade-in">
           <div class="player-avatar">
-            <img src="/assets/images/players/stend.webp" alt="Stend - Support ZYB Esport" width="1200" height="800" loading="lazy">
+            <img src="/assets/images/players/ripp.webp" alt="Riippp - Support ZYB Esport" width="400" height="400" loading="lazy">
             <span class="role-badge">Support</span>
           </div>
           <div class="player-info">
-            <div class="player-name">Stend</div>
-            <div class="player-real-name">Support</div>
-            <div class="player-role">Support &middot; Playoffs Spring 2026</div>
+            <div class="player-name">Riippp</div>
+            <div class="player-real-name">Roster fondateur</div>
+            <div class="player-role">Support · Titulaire Summer 2026</div>
+          </div>
+        </div>
+
+        <!-- Nisqy - Coach -->
+        <div class="player-card fade-in" style="border: 2px solid var(--gold);">
+          <div class="player-avatar">
+            <img src="/assets/images/players/nisqy.webp" alt="Nisqy - Coach principal et fondateur ZYB Esport" width="400" height="317" loading="lazy">
+            <span class="role-badge" style="background: var(--gold); color: var(--bg-primary);">Coach</span>
+          </div>
+          <div class="player-info">
+            <div class="player-name"><a href="/equipe/nisqy-zyb/" style="color: inherit; text-decoration: none;">Nisqy</a></div>
+            <div class="player-real-name">Yasin Dincer</div>
+            <div class="player-role">Coach principal · Fondateur</div>
             <div class="player-links">
-              <a href="/blog/stend-remplace-ripp-support/" title="Annonce arrivée Stend">📰</a>
+              <a href="https://twitch.tv/nisqyy" target="_blank" class="twitch" title="Twitch">📺</a>
+              <a href="https://x.com/Nisqy" target="_blank" title="Twitter/X">𝕏</a>
             </div>
+            <a href="/equipe/nisqy-zyb/" class="btn-secondary" style="display: inline-block; margin-top: 14px; padding: 6px 14px; font-size: 0.85rem;">Profil de Nisqy →</a>
           </div>
         </div>
 
@@ -132,12 +152,13 @@ schema: |
   <!-- Season Info -->
   <section class="section" style="background: var(--bg-secondary);">
     <div class="container">
-      <h2 class="section-title fade-in">Saison <span class="text-gold">LFL Spring 2026</span></h2>
-      <div style="max-width: 700px; margin: 0 auto; text-align: center;">
-        <p class="fade-in" style="color: var(--text-muted); margin-bottom: 20px;">ZYB Esport dispute les <strong>playoffs LFL Spring 2026</strong> en tant que 8<sup>e</sup> seed. Après une élimination 0-2 face à Solary en Quart de Finale Upper Bracket, l'équipe accueille <strong>Stend</strong> au support pour le Lower Bracket et vise une qualification EMEA Masters Spring.</p>
+      <h2 class="section-title fade-in">Saison <span class="text-gold">LFL Summer Split 2026</span></h2>
+      <div style="max-width: 720px; margin: 0 auto; text-align: center;">
+        <p class="fade-in" style="color: var(--text-muted); margin-bottom: 20px;">Après une <strong>8<sup>e</sup> place au Spring Split 2026</strong> (3V-6D, élimination en LB R1 face à Vitality.Bee), ZYB Esport entame le <strong>LFL Summer Split 2026</strong> avec un roster largement refondu. <strong>Adam</strong> (ex-Karmine Corp, ex-Fnatic LEC, ex-Vitality) au top et <strong>Saken</strong> (ex-Karmine Corp 2021, ex-LDLC OL) au mid rejoignent Manaty, Jezu et Riippp. <strong>Nisqy</strong> arrête de jouer en LFL et devient coach principal de la structure. Objectif : top 4 et qualification EMEA Masters Summer.</p>
         <div class="fade-in" style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
-          <a href="/calendrier/" class="btn-primary">Calendrier des matchs</a>
-          <a href="/resultats/" class="btn-secondary">Résultats & Classement</a>
+          <a href="/blog/mercato-adam-saken-nisqy-coach-summer-2026/" class="btn-primary">Lire l'annonce mercato</a>
+          <a href="/calendrier/" class="btn-secondary">Calendrier des matchs</a>
+          <a href="/resultats/" class="btn-secondary">Résultats Spring</a>
           <a href="/archives/" class="btn-secondary">Anciens joueurs</a>
         </div>
       </div>
@@ -148,19 +169,12 @@ schema: |
   <section class="section twitch-section">
     <div class="container">
       <h2 class="section-title fade-in">Streams <span class="text-gold">Twitch</span></h2>
-      <p style="text-align: center; color: var(--text-muted); margin-bottom: 30px;">Suivez nos joueurs en live sur Twitch</p>
+      <p style="text-align: center; color: var(--text-muted); margin-bottom: 30px;">Suivez nos joueurs et notre coach en live sur Twitch</p>
       <div class="twitch-grid">
         <a href="https://twitch.tv/nisqyy" target="_blank" class="twitch-card fade-in">
           <div class="twitch-preview"><span class="twitch-icon">📺</span></div>
           <div class="twitch-info">
             <span class="twitch-name">Nisqy</span>
-            <span class="twitch-link">Regarder →</span>
-          </div>
-        </a>
-        <a href="https://twitch.tv/waolol" target="_blank" class="twitch-card fade-in">
-          <div class="twitch-preview"><span class="twitch-icon">📺</span></div>
-          <div class="twitch-info">
-            <span class="twitch-name">Wao</span>
             <span class="twitch-link">Regarder →</span>
           </div>
         </a>
@@ -188,3 +202,85 @@ schema: |
       </div>
     </div>
   </section>
+
+  <!-- FAQ schema.org -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container" style="max-width: 820px;">
+      <h2 class="section-title fade-in">Questions <span class="text-gold">fréquentes</span></h2>
+
+      <div class="fade-in" style="margin-bottom: 20px;">
+        <h3 style="color: var(--gold); margin-bottom: 8px;">Qui sont les joueurs de ZYB Esport pour le LFL Summer 2026 ?</h3>
+        <p style="color: var(--text-muted);">Le roster Summer Split 2026 de ZYB Esport est composé de <a href="/equipe/adam-zyb/">Adam</a> (top laner), <a href="/equipe/manaty-zyb/">Manaty</a> (jungler), <a href="/equipe/saken-zyb/">Saken</a> (mid laner), <a href="/equipe/jezu-zyb/">Jezu</a> (AD carry) et Riippp (support). <a href="/equipe/nisqy-zyb/">Nisqy</a>, fondateur de la structure, occupe désormais le poste de coach principal.</p>
+      </div>
+
+      <div class="fade-in" style="margin-bottom: 20px;">
+        <h3 style="color: var(--gold); margin-bottom: 8px;">Qui est le coach de ZYB Esport ?</h3>
+        <p style="color: var(--text-muted);">Le coach principal de ZYB Esport est <strong>Yasin « Nisqy » Dincer</strong>, fondateur de la structure. Il a quitté son poste de mid laner titulaire à la fin du Spring Split 2026 pour endosser officiellement le rôle de coach pour le Summer Split, tout en restant CEO et figure publique de l'équipe.</p>
+      </div>
+
+      <div class="fade-in" style="margin-bottom: 20px;">
+        <h3 style="color: var(--gold); margin-bottom: 8px;">Qui remplace Wao et Nisqy au sein du roster ZYB ?</h3>
+        <p style="color: var(--text-muted)"><strong>Adam Maanane</strong> remplace Wao au top lane, et <strong>Lucas « Saken » Fayard</strong> remplace Nisqy au mid lane. Les deux joueurs ont déjà partagé la solo lane par le passé (Karmine Corp 2021, French Flair en début 2026).</p>
+      </div>
+
+      <div class="fade-in" style="margin-bottom: 20px;">
+        <h3 style="color: var(--gold); margin-bottom: 8px;">Quel est l'objectif de ZYB Esport pour le LFL Summer Split 2026 ?</h3>
+        <p style="color: var(--text-muted);">L'objectif sportif annoncé est de <strong>finir top 4 du LFL Summer Split 2026</strong> pour décrocher une qualification à l'<strong>EMEA Masters Summer 2026</strong> en septembre. C'est l'ambition affichée depuis le lancement du projet ZYB, désormais soutenue par un roster considérablement renforcé.</p>
+      </div>
+
+      <div class="fade-in">
+        <h3 style="color: var(--gold); margin-bottom: 8px;">Quand commence le LFL Summer Split 2026 ?</h3>
+        <p style="color: var(--text-muted);">Le coup d'envoi du LFL Summer Split 2026 est attendu pour <strong>fin juin / début juillet 2026</strong>. La date précise sera communiquée officiellement par la LFL une fois la deadline d'annonce des rosters passée (mi-juin). Suivez l'actualité sur <a href="/calendrier/">la page calendrier</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qui sont les joueurs de ZYB Esport pour le LFL Summer 2026 ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le roster Summer Split 2026 de ZYB Esport est composé d'Adam (top laner), Manaty (jungler), Saken (mid laner), Jezu (AD carry) et Riippp (support). Nisqy, fondateur de la structure, occupe désormais le poste de coach principal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qui est le coach de ZYB Esport ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le coach principal de ZYB Esport est Yasin « Nisqy » Dincer, fondateur de la structure. Il a quitté son poste de mid laner titulaire à la fin du Spring Split 2026 pour endosser officiellement le rôle de coach pour le Summer Split, tout en restant CEO et figure publique de l'équipe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qui remplace Wao et Nisqy au sein du roster ZYB ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Adam Maanane remplace Wao au top lane, et Lucas « Saken » Fayard remplace Nisqy au mid lane. Les deux joueurs ont déjà partagé la solo lane par le passé (Karmine Corp 2021, French Flair en début 2026)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel est l'objectif de ZYB Esport pour le LFL Summer Split 2026 ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "L'objectif sportif annoncé est de finir top 4 du LFL Summer Split 2026 pour décrocher une qualification à l'EMEA Masters Summer 2026 en septembre. C'est l'ambition affichée depuis le lancement du projet ZYB, désormais soutenue par un roster considérablement renforcé."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quand commence le LFL Summer Split 2026 ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le coup d'envoi du LFL Summer Split 2026 est attendu pour fin juin / début juillet 2026. La date précise sera communiquée officiellement par la LFL une fois la deadline d'annonce des rosters passée (mi-juin)."
+        }
+      }
+    ]
+  }
+  </script>

@@ -1443,3 +1443,118 @@ h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--text-bright); li
   .info-grid { grid-template-columns: 1fr; }
   .archive-timeline { flex-direction: column; align-items: stretch; }
 }
+
+/* ============================================
+   SEO CONTENT PAGES — prose, TOC, callouts, data tables, timeline
+   ============================================ */
+
+/* ---- Prose typography wrapper ---- */
+.prose { line-height: 1.8; font-size: 1.05rem; color: var(--text); }
+.prose > p { margin-bottom: 20px; }
+.prose strong { color: var(--text-bright); }
+.prose a { font-weight: 600; }
+.prose h2 {
+  font-size: 1.6rem; margin: 50px 0 18px; padding-bottom: 12px;
+  border-bottom: 1px solid var(--border); scroll-margin-top: 90px;
+}
+.prose h3 {
+  font-size: 1.2rem; margin: 32px 0 12px; color: var(--gold-light);
+  scroll-margin-top: 90px;
+}
+.prose ul, .prose ol { margin: 0 0 22px; padding-left: 0; list-style: none; }
+.prose ul li { position: relative; padding-left: 26px; margin-bottom: 12px; }
+.prose ul li::before {
+  content: ''; position: absolute; left: 5px; top: 11px;
+  width: 7px; height: 7px; background: var(--gold); transform: rotate(45deg);
+}
+.prose ol { counter-reset: li; }
+.prose ol li { position: relative; padding-left: 38px; margin-bottom: 14px; counter-increment: li; }
+.prose ol li::before {
+  content: counter(li); position: absolute; left: 0; top: 1px;
+  width: 24px; height: 24px; background: rgba(200, 155, 60, 0.15); color: var(--gold);
+  border-radius: 50%; font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+.prose blockquote {
+  border-left: 3px solid var(--gold); padding: 20px 25px; margin: 30px 0;
+  background: linear-gradient(135deg, var(--bg-card), rgba(200, 155, 60, 0.04));
+  border-radius: 0 var(--radius) var(--radius) 0; font-style: italic;
+  color: var(--text); font-size: 1.1rem; line-height: 1.7;
+}
+
+/* ---- Lede / intro paragraph ---- */
+.prose-lede { font-size: 1.18rem; line-height: 1.7; color: var(--text-bright); margin-bottom: 30px; }
+
+/* ---- Table of contents ---- */
+.toc {
+  background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--gold);
+  border-radius: var(--radius); padding: 22px 26px; margin: 0 0 40px;
+}
+.toc-title {
+  font-family: var(--font-heading); font-size: 0.78rem; text-transform: uppercase;
+  letter-spacing: 1.5px; color: var(--gold); margin-bottom: 14px;
+}
+.toc ol { counter-reset: toc; list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 35px; }
+.toc li { counter-increment: toc; margin-bottom: 9px; break-inside: avoid; }
+.toc a { color: var(--text); font-size: 0.92rem; }
+.toc a::before { content: counter(toc) ". "; color: var(--gold); font-weight: 700; }
+.toc a:hover { color: var(--gold); }
+
+/* ---- Callout "à retenir" ---- */
+.callout {
+  background: linear-gradient(135deg, var(--bg-card), rgba(200, 155, 60, 0.05));
+  border: 1px solid var(--border); border-left: 4px solid var(--gold);
+  border-radius: 0 var(--radius) var(--radius) 0; padding: 22px 26px; margin: 30px 0;
+}
+.callout-title {
+  font-family: var(--font-heading); font-size: 0.85rem; text-transform: uppercase;
+  letter-spacing: 1px; color: var(--gold); margin-bottom: 12px;
+}
+.callout > p:last-child, .callout > ul:last-child { margin-bottom: 0; }
+.callout.cyan { border-left-color: var(--cyan); background: linear-gradient(135deg, var(--bg-card), rgba(10, 200, 185, 0.05)); }
+.callout.cyan .callout-title { color: var(--cyan); }
+.callout.cyan ul li::before { background: var(--cyan); }
+
+/* ---- Data table ---- */
+.data-table-wrap { overflow-x: auto; margin: 25px 0; border: 1px solid var(--border); border-radius: var(--radius); }
+.data-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.data-table thead th {
+  background: var(--bg-secondary); color: var(--gold); text-align: left; padding: 14px 16px;
+  font-family: var(--font-heading); font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.5px;
+  border-bottom: 2px solid var(--border); white-space: nowrap;
+}
+.data-table tbody td { padding: 13px 16px; border-bottom: 1px solid var(--border); color: var(--text); vertical-align: top; }
+.data-table tbody tr:last-child td { border-bottom: none; }
+.data-table tbody tr { transition: background var(--transition); }
+.data-table tbody tr:hover { background: var(--bg-card-hover); }
+.data-table tbody tr.highlight td { background: rgba(200, 155, 60, 0.10); }
+.data-table tbody tr.highlight td:first-child { box-shadow: inset 3px 0 0 var(--gold); font-weight: 700; }
+.data-table strong { color: var(--text-bright); }
+.data-table .rank { font-family: var(--font-heading); color: var(--gold); font-weight: 700; text-align: center; }
+.data-table .tag-win { color: var(--green); font-weight: 700; }
+.data-table .tag-loss { color: var(--red); font-weight: 700; }
+
+/* ---- Vertical timeline ---- */
+.v-timeline { position: relative; margin: 30px 0; padding-left: 32px; }
+.v-timeline::before { content: ''; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--gold), var(--border)); }
+.v-timeline-item { position: relative; margin-bottom: 28px; }
+.v-timeline-item:last-child { margin-bottom: 0; }
+.v-timeline-item::before {
+  content: ''; position: absolute; left: -32px; top: 3px; width: 16px; height: 16px;
+  border-radius: 50%; background: var(--bg-primary); border: 3px solid var(--gold);
+}
+.v-timeline-year { font-family: var(--font-heading); color: var(--gold); font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+.v-timeline-title { font-family: var(--font-heading); color: var(--text-bright); font-size: 1.05rem; margin-bottom: 6px; }
+.v-timeline-item p { margin: 0; }
+
+/* ---- Key facts grid ---- */
+.facts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 28px 0; }
+.fact-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 16px; text-align: center; }
+.fact-num { font-family: var(--font-heading); font-size: 1.7rem; color: var(--gold); font-weight: 900; line-height: 1; }
+.fact-label { font-size: 0.8rem; color: var(--text-muted); margin-top: 8px; }
+
+@media (max-width: 768px) {
+  .toc ol { columns: 1; }
+  .prose { font-size: 1rem; }
+  .prose h2 { font-size: 1.35rem; }
+}

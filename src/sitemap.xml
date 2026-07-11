@@ -2,26 +2,107 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://teamzyb-esport.lol/</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/equipe/</loc>
-    <lastmod>2026-05-08</lastmod>
+    <lastmod>2026-05-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://teamzyb-esport.lol/resultats/</loc>
+    <loc>https://teamzyb-esport.lol/soloq-challenge/</loc>
+    <lastmod>2026-07-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/locke-pick-lfl-summer-2026/</loc>
+    <lastmod>2026-07-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/champion-locke-nouveau-champion-lol-2026/</loc>
+    <lastmod>2026-06-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Player profile pages (12 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/equipe/nisqy-zyb/</loc>
     <lastmod>2026-05-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/equipe/wao-zyb/</loc>
+    <lastmod>2026-05-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/equipe/manaty-zyb/</loc>
+    <lastmod>2026-05-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/equipe/jezu-zyb/</loc>
+    <lastmod>2026-05-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/equipe/stend-zyb/</loc>
+    <lastmod>2026-05-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <!-- Nouvelles recrues Summer 2026 (1 juin 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/equipe/adam-zyb/</loc>
+    <lastmod>2026-06-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/equipe/saken-zyb/</loc>
+    <lastmod>2026-06-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/resultats/</loc>
+    <lastmod>2026-05-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/calendrier/</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- SEO pillar pages (refonte 2 juin 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/nisqy/</loc>
+    <lastmod>2026-06-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/fearless-draft/</loc>
+    <lastmod>2026-06-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/mercato-lfl-summer-2026/</loc>
+    <lastmod>2026-06-09</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
@@ -32,16 +113,64 @@
   </url>
   <url>
     <loc>https://teamzyb-esport.lol/blog/</loc>
-    <lastmod>2026-05-12</lastmod>
+    <lastmod>2026-06-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <!-- Preview Summer Split 2026 (9 juin 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/preview-summer-split-2026-zyb/</loc>
+    <lastmod>2026-06-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <!-- Mercato Summer 2026 : Adam, Saken, Nisqy coach (7 juin 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/mercato-adam-saken-nisqy-coach-summer-2026/</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/nisqy-belgique-esports-nations-cup-2026/</loc>
+    <lastmod>2026-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <!-- Bilan Spring Split 2026 complet (21 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/bilan-spring-2026-zyb-esport/</loc>
+    <lastmod>2026-05-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Avenir ZYB Summer Split 2026 (21 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/avenir-zyb-summer-split-2026/</loc>
+    <lastmod>2026-05-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <!-- Top 5 moments Spring Split 2026 (21 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/top-5-moments-spring-2026-zyb/</loc>
+    <lastmod>2026-05-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <!-- Defaite LB R1 vs Vitality.Bee (13 May 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-vitality-bee-defaite-lb-playoffs/</loc>
+    <lastmod>2026-05-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
   <!-- Preview LB R1 vs Vitality.Bee (12 May 2026) -->
   <url>
     <loc>https://teamzyb-esport.lol/blog/zyb-vs-vitality-bee-preview-lb-playoffs/</loc>
     <lastmod>2026-05-12</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <priority>0.9</priority>
   </url>
   <!-- Nisqy coach rumeur (12 May 2026) -->
   <url>
@@ -98,20 +227,8 @@
   </url>
   <!-- Week 4 / End of regular season articles (1-2 May 2026) -->
   <url>
-    <loc>https://teamzyb-esport.lol/blog/avenir-zyb-summer-split-2026/</loc>
-    <lastmod>2026-05-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://teamzyb-esport.lol/blog/bilan-phase-reguliere-lfl-spring-2026/</loc>
     <lastmod>2026-05-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://teamzyb-esport.lol/blog/zyb-elimine-playoffs-lfl-spring-2026/</loc>
-    <lastmod>2026-05-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
