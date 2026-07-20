@@ -122,45 +122,70 @@ h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--text-bright); li
 .text-cyan { color: var(--cyan); }
 .text-muted { color: var(--text-muted); }
 
-/* ---------- Buttons ---------- */
-.btn {
+/* ---------- Buttons (style "angulaire esport") ---------- */
+/* Chaque classe est autonome : fonctionne seule (.btn-primary) ou combinée (.btn .btn-primary). */
+.btn, .btn-primary, .btn-secondary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 12px 28px;
-  border-radius: var(--radius);
+  padding: 14px 32px;
   font-family: var(--font-heading);
   font-size: 0.85rem;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1.5px;
   border: 2px solid transparent;
   cursor: pointer;
-  transition: all var(--transition);
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition), color var(--transition);
+  /* coins biseautés HUD */
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
 }
+/* reflet lumineux qui balaye au survol */
+.btn::after, .btn-primary::after, .btn-secondary::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+  pointer-events: none;
+}
+.btn:hover::after, .btn-primary:hover::after, .btn-secondary:hover::after { left: 130%; }
+
 .btn-primary {
-  background: linear-gradient(135deg, var(--gold), #b8860b);
+  background: linear-gradient(135deg, var(--gold), #e0b850);
   color: #0a0a0f;
-  border-color: var(--gold);
+  border-color: transparent;
+  box-shadow: 0 4px 14px rgba(200, 155, 60, 0.25);
 }
-.btn-primary:hover {
-  background: transparent;
-  color: var(--gold);
-  box-shadow: 0 0 20px rgba(200, 155, 60, 0.3);
-}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(200, 155, 60, 0.45); }
+
 .btn-secondary {
-  background: rgba(10, 200, 185, 0.08);
+  background: transparent;
   color: var(--cyan);
-  border-color: var(--cyan);
+  border: 2px solid var(--cyan);
 }
-.btn-secondary:hover {
-  background: var(--cyan);
-  color: var(--bg-primary);
-  box-shadow: 0 0 20px rgba(10, 200, 185, 0.3);
+.btn-secondary:hover { background: rgba(10, 200, 185, 0.12); color: var(--text-bright); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(10, 200, 185, 0.25); }
+
+.btn-sm { padding: 11px 24px; font-size: 0.8rem; }
+.btn:active, .btn-primary:active, .btn-secondary:active { transform: translateY(0); }
+
+.btn:focus-visible, .btn-primary:focus-visible, .btn-secondary:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 3px;
 }
-.btn-sm { padding: 10px 22px; font-size: 0.8rem; }
-.btn:hover { transform: translateY(-1px); }
-.btn-primary:active, .btn-secondary:active { transform: translateY(1px); }
+@media (prefers-reduced-motion: reduce) {
+  .btn, .btn-primary, .btn-secondary { transition: none; }
+  .btn::after, .btn-primary::after, .btn-secondary::after { display: none; }
+  .btn:hover, .btn-primary:hover, .btn-secondary:hover { transform: none; }
+}
 
 /* ---------- Navigation ---------- */
 .navbar {
@@ -1375,6 +1400,8 @@ h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--text-bright); li
   border-radius: var(--radius); font-size: 0.85rem; color: var(--text); font-weight: 600;
 }
 .team-tag.zyb { border-color: var(--gold); color: var(--gold); background: rgba(200, 155, 60, 0.1); }
+a.team-tag { transition: all var(--transition); }
+a.team-tag:hover { border-color: var(--gold); color: var(--gold); background: var(--bg-card-hover); transform: translateY(-2px); }
 
 /* ============================================
    ARCHIVES PAGE
@@ -1558,3 +1585,78 @@ h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--text-bright); li
   .prose { font-size: 1rem; }
   .prose h2 { font-size: 1.35rem; }
 }
+
+/* ============================================
+   CALENDAR — refonte CRO / rétention (Summer 2026)
+   ============================================ */
+.section-subtitle { text-align: center; color: var(--text-muted); max-width: 640px; margin: -30px auto 40px; font-size: 0.95rem; }
+.hero-mini .section-subtitle { margin: 10px auto 0; }
+
+/* Badge de fraîcheur */
+.freshness {
+  display: inline-flex; align-items: center; gap: 8px; font-size: 0.78rem;
+  color: var(--text-muted); border: 1px solid var(--border); border-radius: 30px;
+  padding: 5px 14px; margin-bottom: 18px; letter-spacing: 0.5px;
+}
+.freshness .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); animation: pulse 2s infinite; }
+
+/* Carte "Prochain match" */
+.next-match {
+  position: relative; overflow: hidden;
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-card) 55%, rgba(200,155,60,.08) 100%);
+  border: 1px solid var(--border); border-radius: var(--radius); padding: 34px; margin-bottom: 22px;
+}
+.next-match::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: linear-gradient(180deg, var(--gold), var(--cyan)); }
+.nm-top { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+.nm-label { font-family: var(--font-heading); font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); }
+.status-pill { display: inline-flex; align-items: center; gap: 7px; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; padding: 4px 12px; border-radius: 30px; border: 1px solid var(--border); color: var(--text-muted); }
+.status-pill .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--text-muted); }
+.status-pill.live { color: var(--red); border-color: var(--red); }
+.status-pill.live .live-dot { background: var(--red); box-shadow: 0 0 8px var(--red); animation: pulse 1.4s infinite; }
+.nm-title { font-size: 1.7rem; color: var(--text-bright); margin-bottom: 8px; line-height: 1.25; text-wrap: balance; }
+.nm-desc { color: var(--text-muted); font-size: 0.95rem; max-width: 640px; margin-bottom: 22px; }
+.nm-desc strong { color: var(--text); }
+.nm-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+
+/* Boutons sociaux */
+.social-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.social-btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--bg-card); color: var(--text); font-size: 0.85rem; font-weight: 600; transition: all var(--transition); }
+.social-btn:hover { border-color: #9146ff; color: #fff; background: rgba(145,70,255,.12); }
+.social-btn.x:hover { border-color: var(--text-bright); color: var(--text-bright); background: rgba(255,255,255,.06); }
+.social-btn .ic { font-size: 1.05rem; }
+
+/* Embed Twitch responsive 16:9 */
+.twitch-embed-wrap { max-width: 900px; margin: 0 auto; }
+.twitch-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); background: #000; }
+.twitch-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.twitch-caption { text-align: center; color: var(--text-muted); font-size: 0.82rem; margin-top: 12px; }
+.twitch-caption a { font-weight: 600; }
+
+.info-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+
+@media (max-width: 768px) {
+  .next-match { padding: 26px 22px; }
+  .nm-title { font-size: 1.35rem; }
+}
+
+/* ============================================
+   PAGES ÉQUIPE LFL (/lfl/{equipe}-lol/)
+   ============================================ */
+.team-hero { padding: 120px 0 40px; text-align: center; position: relative;
+  background: radial-gradient(ellipse at 50% 0%, rgba(200,155,60,.07) 0%, transparent 60%), var(--bg-primary);
+  border-bottom: 1px solid var(--border); }
+.team-hero-logo { height: 96px; width: auto; margin: 0 auto 22px; object-fit: contain; }
+.team-hero-mono { width: 96px; height: 96px; margin: 0 auto 22px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-heading); font-weight: 900; font-size: 1.8rem; letter-spacing: 1px;
+  background: var(--bg-card); border: 1px solid var(--border); color: var(--gold); }
+.team-hero h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 12px; }
+.team-hero .team-tagline { color: var(--text-muted); font-size: 1.05rem; max-width: 620px; margin: 0 auto; }
+.team-hero .team-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+
+.team-badges { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+.team-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 0.8rem; font-weight: 600;
+  padding: 6px 14px; border-radius: 30px; background: var(--bg-card); border: 1px solid var(--border); color: var(--text); }
+.team-badge .k { color: var(--text-muted); }
+
+.roster-note { text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 14px; font-style: italic; }
