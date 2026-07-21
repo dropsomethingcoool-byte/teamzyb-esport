@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="{{ twitterCard }}">
   <meta name="twitter:site" content="@ZYB_Esport">
   {% endif %}
-  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/style.css?v={{ assetVersion }}">
   <link rel="icon" href="/assets/images/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -35,6 +35,6 @@
 
   {% include "partials/footer.njk" %}
 
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/main.js?v={{ assetVersion }}" defer></script>
 </body>
 </html>
