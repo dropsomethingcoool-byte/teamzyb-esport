@@ -79,6 +79,28 @@ schema: |
     </div>
   </section>
 
+  <!-- Match en direct (auto : visible pendant la fenêtre d'un match ZYB) -->
+  <section class="section home-live" id="home-live"
+           data-m1="2026-07-21T20:00:00+02:00" data-o1="Karmine Corp Blue"
+           data-m2="2026-07-22T19:00:00+02:00" data-o2="Skillcamp"
+           data-m3="2026-07-23T21:00:00+02:00" data-o3="Solary">
+    <div class="container" style="text-align:center;">
+      <span class="live-flag"><span class="dot"></span>ZYB joue en ce moment</span>
+      <h2 class="section-title" style="margin-bottom:6px;">En direct : ZYB <span class="text-gold">vs <span id="hl-opp">—</span></span></h2>
+      <p class="section-subtitle" style="margin-bottom:0;">Suis le match sur la diffusion officielle de la LFL (OTP) ou le co-stream de Nisqy, directement ici.</p>
+      <div class="live-duo">
+        <div class="live-cell">
+          <div class="live-cell-head"><span class="tag">Officiel</span> Diffusion LFL — OTP</div>
+          <div class="twitch-embed"><div class="hl-slot" data-ch="otplol_" data-autoplay="true"></div></div>
+        </div>
+        <div class="live-cell">
+          <div class="live-cell-head"><span class="tag">Co-stream</span> Nisqy (coach ZYB)</div>
+          <div class="twitch-embed"><div class="hl-slot" data-ch="nisqyy" data-autoplay="false"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Last Match -->
   <section class="section">
     <div class="container">
@@ -186,7 +208,7 @@ schema: |
         </div>
       </div>
       <div style="text-align: center; margin-top: 30px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
-        <a href="/resultats/" class="btn btn-primary btn-sm">Résultats LFL Spring →</a>
+        <a href="/resultats/" class="btn btn-primary btn-sm">Classement & résultats →</a>
         <a href="/archives/" class="btn btn-secondary btn-sm">Voir les archives →</a>
       </div>
     </div>
@@ -454,3 +476,32 @@ schema: |
       </div>
     </div>
   </section>
+
+<script>
+  /* Home : révèle la section "match en direct" pendant la fenêtre d'un match ZYB
+     et n'injecte les lecteurs Twitch qu'à ce moment-là (perf). */
+  (function () {
+    var box = document.getElementById('home-live');
+    if (!box) return;
+    var PARENT = 'teamzyb-esport.lol';
+    var AVANT = 10 * 60 * 1000;   /* on affiche 10 min avant le coup d'envoi */
+    var APRES = 105 * 60 * 1000;  /* et jusqu'à ~1h45 après (BO1 + latence) */
+    var now = Date.now();
+    var current = null;
+    for (var i = 1; i <= 3; i++) {
+      var m = box.getAttribute('data-m' + i);
+      if (!m) continue;
+      var t = new Date(m).getTime();
+      if (now >= t - AVANT && now <= t + APRES) { current = { opp: box.getAttribute('data-o' + i) }; break; }
+    }
+    if (!current) return; /* aucun match en cours : la section reste masquée */
+    var oppEl = document.getElementById('hl-opp');
+    if (oppEl) oppEl.textContent = current.opp;
+    box.querySelectorAll('.hl-slot').forEach(function (slot) {
+      var ch = slot.getAttribute('data-ch');
+      var auto = slot.getAttribute('data-autoplay') === 'true';
+      slot.innerHTML = '<iframe src="https://player.twitch.tv/?channel=' + ch + '&parent=' + PARENT + '&muted=true&autoplay=' + auto + '" title="Diffusion Twitch ' + ch + '" allowfullscreen scrolling="no"></iframe>';
+    });
+    box.classList.add('is-on');
+  })();
+</script>
