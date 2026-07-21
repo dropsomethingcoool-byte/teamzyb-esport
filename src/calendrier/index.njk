@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Calendrier LFL Summer Split 2026 - Prochain match & où regarder ZYB | ZYB Esport"
-description: "Prochain match de ZYB Esport en LFL Summer Split 2026, format, adversaires et diffusion en direct. Roster Adam, Manaty, Saken, Jezu, Riippp · Nisqy coach. Page mise à jour dès la sortie du calendrier officiel."
+description: "Calendrier ZYB Esport LFL Summer Split 2026 : 3 matchs cette semaine — vs Karmine Corp Blue (mar 21/07 20h), vs Skillcamp (mer 22/07 19h), vs Solary (jeu 23/07 21h). Dates, horaires, adversaires et où regarder en direct."
 navActive: "calendrier"
 canonical: "https://teamzyb-esport.lol/calendrier/"
 ogTitle: "Calendrier LFL Summer Split 2026 - ZYB Esport"
@@ -20,7 +20,7 @@ schema: >
         "name": "Quand a lieu le prochain match de ZYB en LFL Summer 2026 ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La LFL n'a pas encore publié la grille détaillée des journées du Summer Split 2026. Dès qu'elle est officialisée, la date et l'adversaire du prochain match de ZYB apparaissent en haut de la page calendrier. Le moyen le plus sûr d'être prévenu est de suivre @ZYB_Esport sur X et la chaîne Twitch de l'équipe."
+          "text": "Cette semaine, ZYB dispute 3 matchs de la LFL Summer Split 2026 : mardi 21 juillet à 20h00 contre Karmine Corp Blue, mercredi 22 juillet à 19h00 contre Skillcamp, et jeudi 23 juillet à 21h00 contre Solary (heures de Paris, CEST). Tous les matchs sont diffusés en direct sur la chaîne Twitch officielle de la LFL (OTP)."
         }
       },
       {
@@ -63,7 +63,7 @@ schema: >
   <div class="container">
     <span class="freshness"><span class="dot"></span>Page vérifiée le <span id="freshness-date">20 juillet 2026</span></span>
     <h1 class="section-title" style="margin-bottom:0;">Calendrier <span class="gold">ZYB — LFL Summer Split 2026</span></h1>
-    <p class="section-subtitle">Prochain match, format, adversaires et où regarder ZYB en direct — mis à jour dès la sortie du calendrier officiel de la LFL.</p>
+    <p class="section-subtitle">Le Summer Split a démarré. ZYB joue <strong>3 matchs cette semaine</strong> — dates, horaires, adversaires et où regarder en direct, tout est ci-dessous.</p>
   </div>
 </section>
 
@@ -71,13 +71,22 @@ schema: >
   <div class="container">
 
     <!-- ====== PROCHAIN MATCH ====== -->
-    <div class="next-match fade-in">
+    <div class="next-match fade-in" id="next-match"
+         data-m1="2026-07-21T20:00:00+02:00" data-o1="Karmine Corp Blue" data-l1="/lfl/karmine-corp-blue-lol/" data-s1="Extérieur"
+         data-m2="2026-07-22T19:00:00+02:00" data-o2="Skillcamp" data-l2="/lfl/skillcamp-lol/" data-s2="Domicile"
+         data-m3="2026-07-23T21:00:00+02:00" data-o3="Solary" data-l3="/lfl/solary-lol/" data-s3="Extérieur">
       <div class="nm-top">
         <span class="nm-label">◆ Prochain match ZYB</span>
-        <span class="status-pill offline"><span class="live-dot"></span>ZYB hors ligne</span>
+        <span class="status-pill offline" id="nm-status"><span class="live-dot"></span>À venir</span>
       </div>
-      <h2 class="nm-title">Coup d'envoi du Summer Split imminent</h2>
-      <p class="nm-desc">La <strong>grille officielle des journées LFL Summer 2026</strong> (adversaires + horaires) n'a pas encore été publiée par la ligue. <strong>Dès qu'elle tombe, le prochain match de ZYB s'affiche ici en premier</strong> — avec l'adversaire, la date et le lien pour suivre en direct. En attendant, le meilleur moyen de ne rien rater, c'est de suivre l'équipe.</p>
+      <h2 class="nm-title">ZYB <span class="gold">vs <span id="nm-opp">Karmine Corp Blue</span></span></h2>
+      <div class="nm-facts">
+        <div class="nm-fact"><span class="k">Jour</span><span class="v" id="nm-day">Mardi 21 juillet</span></div>
+        <div class="nm-fact"><span class="k">Heure</span><span class="v gold" id="nm-time">20h00 <small style="font-weight:400;color:var(--text-muted);">CEST</small></span></div>
+        <div class="nm-fact"><span class="k">Compétition</span><span class="v">LFL Summer 2026 · J<span id="nm-jour">1</span></span></div>
+        <div class="nm-fact"><span class="k">Format</span><span class="v">BO1 · <span id="nm-side">Extérieur</span></span></div>
+      </div>
+      <p class="nm-desc">Coup d'envoi de la <strong>saison 2</strong> pour ZYB. Diffusion en direct et gratuite sur la chaîne officielle de la LFL. <a id="nm-link" href="/lfl/karmine-corp-blue-lol/" style="color:var(--cyan);">En savoir plus sur l'adversaire →</a></p>
       <div class="nm-actions">
         <a href="https://www.twitch.tv/otplol_" target="_blank" rel="noopener" class="btn-primary">📺 Regarder en direct (OTP)</a>
         <div class="social-btns">
@@ -86,6 +95,71 @@ schema: >
         </div>
       </div>
     </div>
+
+    <!-- ====== 3 MATCHS ZYB DE LA SEMAINE ====== -->
+    <h2 class="section-title fade-in" style="margin-top:55px;">Les <span class="gold">3 matchs de ZYB</span> cette semaine</h2>
+    <p class="section-subtitle fade-in">Journées 1 à 3 du LFL Summer Split 2026 — toutes les heures sont données en heure de Paris (CEST).</p>
+    <div class="zyb-week">
+      <div class="wk-card fade-in" data-start="2026-07-21T20:00:00+02:00">
+        <div class="wk-head"><span class="wk-jour">Journée 1</span><span class="wk-badge"></span></div>
+        <div class="wk-opp"><span class="vs">vs</span>Karmine Corp Blue</div>
+        <div class="wk-when"><strong>Mardi 21 juillet</strong> · 20h00</div>
+        <div class="wk-side">Extérieur · BO1</div>
+        <a class="wk-link" href="/lfl/karmine-corp-blue-lol/">Fiche Karmine Corp Blue →</a>
+      </div>
+      <div class="wk-card fade-in" data-start="2026-07-22T19:00:00+02:00">
+        <div class="wk-head"><span class="wk-jour">Journée 2</span><span class="wk-badge"></span></div>
+        <div class="wk-opp"><span class="vs">vs</span>Skillcamp</div>
+        <div class="wk-when"><strong>Mercredi 22 juillet</strong> · 19h00</div>
+        <div class="wk-side">Domicile · BO1</div>
+        <a class="wk-link" href="/lfl/skillcamp-lol/">Fiche Skillcamp →</a>
+      </div>
+      <div class="wk-card fade-in" data-start="2026-07-23T21:00:00+02:00">
+        <div class="wk-head"><span class="wk-jour">Journée 3</span><span class="wk-badge"></span></div>
+        <div class="wk-opp"><span class="vs">vs</span>Solary</div>
+        <div class="wk-when"><strong>Jeudi 23 juillet</strong> · 21h00</div>
+        <div class="wk-side">Extérieur · BO1</div>
+        <a class="wk-link" href="/lfl/solary-lol/">Fiche Solary →</a>
+      </div>
+    </div>
+
+    <!-- ====== GRILLE COMPLÈTE LFL — 3 JOURNÉES ====== -->
+    <h2 class="section-title fade-in" style="margin-top:60px;">Programme complet <span class="gold">LFL Summer</span> — cette semaine</h2>
+    <p class="section-subtitle fade-in">Les 15 matchs des journées 1, 2 et 3. Les affiches de ZYB sont surlignées.</p>
+
+    <div class="lfl-day fade-in">
+      <h3>Journée 1 <span class="d">— Mardi 21 juillet 2026</span></h3>
+      <table class="fx-table">
+        <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home">TLN Pirates</span><span class="vs">vs</span><span class="away">Ici Japon Corp.</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">19h00</td><td class="fx-match"><span class="home">Vitality.Bee</span><span class="vs">vs</span><span class="away">Esprit Shōnen</span></td><td class="fx-tag"></td></tr>
+        <tr class="zyb-row"><td class="fx-time">20h00</td><td class="fx-match"><span class="home">Karmine Corp Blue</span><span class="vs">vs</span><span class="away zyb">ZYB Esport</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
+        <tr><td class="fx-time">21h00</td><td class="fx-match"><span class="home">Galions</span><span class="vs">vs</span><span class="away">Joblife</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">22h00</td><td class="fx-match"><span class="home">Solary</span><span class="vs">vs</span><span class="away">Skillcamp</span></td><td class="fx-tag"></td></tr>
+      </table>
+    </div>
+
+    <div class="lfl-day fade-in">
+      <h3>Journée 2 <span class="d">— Mercredi 22 juillet 2026</span></h3>
+      <table class="fx-table">
+        <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home">TLN Pirates</span><span class="vs">vs</span><span class="away">Vitality.Bee</span></td><td class="fx-tag"></td></tr>
+        <tr class="zyb-row"><td class="fx-time">19h00</td><td class="fx-match"><span class="home zyb">ZYB Esport</span><span class="vs">vs</span><span class="away">Skillcamp</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
+        <tr><td class="fx-time">20h00</td><td class="fx-match"><span class="home">Galions</span><span class="vs">vs</span><span class="away">Ici Japon Corp.</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">21h00</td><td class="fx-match"><span class="home">Solary</span><span class="vs">vs</span><span class="away">Joblife</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">22h00</td><td class="fx-match"><span class="home">Karmine Corp Blue</span><span class="vs">vs</span><span class="away">Esprit Shōnen</span></td><td class="fx-tag"></td></tr>
+      </table>
+    </div>
+
+    <div class="lfl-day fade-in">
+      <h3>Journée 3 <span class="d">— Jeudi 23 juillet 2026</span></h3>
+      <table class="fx-table">
+        <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home">Skillcamp</span><span class="vs">vs</span><span class="away">Esprit Shōnen</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">19h00</td><td class="fx-match"><span class="home">Joblife</span><span class="vs">vs</span><span class="away">Ici Japon Corp.</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">20h00</td><td class="fx-match"><span class="home">Galions</span><span class="vs">vs</span><span class="away">Vitality.Bee</span></td><td class="fx-tag"></td></tr>
+        <tr class="zyb-row"><td class="fx-time">21h00</td><td class="fx-match"><span class="home">Solary</span><span class="vs">vs</span><span class="away zyb">ZYB Esport</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
+        <tr><td class="fx-time">22h00</td><td class="fx-match"><span class="home">Karmine Corp Blue</span><span class="vs">vs</span><span class="away">TLN Pirates</span></td><td class="fx-tag"></td></tr>
+      </table>
+    </div>
+    <p class="section-subtitle" style="margin-top:20px;">Calendrier officiel susceptible d'évoluer (report, avancement). Source : diffusions LFL sur <a href="https://www.twitch.tv/otplol_" target="_blank" rel="noopener">OTP</a>.</p>
 
     <!-- ====== EMBED TWITCH LIVE (OTP) ====== -->
     <h2 class="section-title fade-in" style="margin-top:55px;">Regarder <span class="gold">ZYB en direct</span></h2>
@@ -169,7 +243,7 @@ schema: >
     <div class="faq-list">
       <div class="faq-item fade-in">
         <h3>Quand a lieu le prochain match de ZYB en LFL Summer 2026 ?</h3>
-        <p>La LFL n'a pas encore publié la grille détaillée des journées du Summer Split. Dès qu'elle est officialisée, la date et l'adversaire du prochain match de ZYB apparaissent en haut de cette page. Le plus sûr pour être prévenu·e : suivre <a href="https://x.com/ZYB_Esport" target="_blank" rel="noopener">@ZYB_Esport</a>.</p>
+        <p>Cette semaine, ZYB joue 3 fois : <strong>mardi 21 juillet à 20h00</strong> contre Karmine Corp Blue, <strong>mercredi 22 juillet à 19h00</strong> contre Skillcamp et <strong>jeudi 23 juillet à 21h00</strong> contre Solary (heure de Paris). Le prochain match à venir s'affiche toujours en haut de cette page. Pour être prévenu·e : suivre <a href="https://x.com/ZYB_Esport" target="_blank" rel="noopener">@ZYB_Esport</a>.</p>
       </div>
       <div class="faq-item fade-in">
         <h3>Où regarder les matchs de ZYB en direct ?</h3>
@@ -224,5 +298,63 @@ schema: >
     var mois = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
     var d = new Date();
     el.textContent = d.getDate() + ' ' + mois[d.getMonth()] + ' ' + d.getFullYear();
+  })();
+
+  /* Prochain match + statut live/à venir/terminé (piloté côté client, reste juste sans redéploiement) */
+  (function () {
+    var jours = ['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'];
+    var mois = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+    var DUREE = 75 * 60 * 1000; /* fenêtre "live" approximative d'un BO1 */
+    var now = Date.now();
+
+    /* --- Cartes de la semaine : badge à venir / live / terminé + prochain --- */
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.wk-card'));
+    var nextCard = null;
+    cards.forEach(function (c) {
+      var t = new Date(c.getAttribute('data-start')).getTime();
+      var badge = c.querySelector('.wk-badge');
+      if (now >= t && now < t + DUREE) {
+        c.classList.add('is-live'); badge.className = 'wk-badge live'; badge.textContent = '● En direct';
+      } else if (now >= t + DUREE) {
+        c.classList.add('is-done'); badge.className = 'wk-badge done'; badge.textContent = 'Terminé';
+      } else {
+        badge.className = 'wk-badge'; badge.textContent = 'À venir';
+        if (!nextCard) nextCard = c;
+      }
+    });
+    if (nextCard) { nextCard.classList.add('is-next'); nextCard.querySelector('.wk-badge').className = 'wk-badge next'; nextCard.querySelector('.wk-badge').textContent = 'Prochain'; }
+
+    /* --- Bloc hero "Prochain match" : choisit le prochain des 3, ou le dernier joué --- */
+    var box = document.getElementById('next-match');
+    if (!box) return;
+    var list = [];
+    for (var i = 1; i <= 3; i++) {
+      var m = box.getAttribute('data-m' + i);
+      if (!m) continue;
+      list.push({ t: new Date(m).getTime(), opp: box.getAttribute('data-o' + i), link: box.getAttribute('data-l' + i), side: box.getAttribute('data-s' + i), jour: i });
+    }
+    var live = null, upcoming = null, last = null;
+    list.forEach(function (x) {
+      if (now >= x.t && now < x.t + DUREE) live = x;
+      else if (now < x.t) { if (!upcoming) upcoming = x; }
+      else last = x;
+    });
+    var sel = live || upcoming || last || list[0];
+    if (!sel) return;
+    var d = new Date(sel.t);
+    var set = function (id, v) { var e = document.getElementById(id); if (e) e.textContent = v; };
+    set('nm-opp', sel.opp);
+    set('nm-day', jours[d.getDay()] + ' ' + d.getDate() + ' ' + mois[d.getMonth()]);
+    set('nm-jour', sel.jour);
+    set('nm-side', sel.side);
+    var tEl = document.getElementById('nm-time');
+    if (tEl) tEl.innerHTML = ('0' + d.getHours()).slice(-2) + 'h' + ('0' + d.getMinutes()).slice(-2) + ' <small style="font-weight:400;color:var(--text-muted);">heure de Paris</small>';
+    var linkEl = document.getElementById('nm-link'); if (linkEl && sel.link) linkEl.setAttribute('href', sel.link);
+    var st = document.getElementById('nm-status');
+    if (st) {
+      if (live) { st.className = 'status-pill live'; st.innerHTML = '<span class="live-dot"></span>En direct maintenant'; }
+      else if (upcoming) { st.className = 'status-pill offline'; st.innerHTML = '<span class="live-dot"></span>À venir'; }
+      else { st.className = 'status-pill offline'; st.innerHTML = '<span class="live-dot"></span>Dernier match'; box.querySelector('.nm-title .gold').firstChild.textContent = 'vs '; }
+    }
   })();
 </script>

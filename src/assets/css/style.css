@@ -1634,6 +1634,57 @@ a.team-tag:hover { border-color: var(--gold); color: var(--gold); background: va
 
 .info-card:hover { border-color: var(--gold); transform: translateY(-3px); }
 
+/* ====== Prochain match : ligne d'infos clés ====== */
+.nm-facts { display: flex; flex-wrap: wrap; gap: 10px 26px; margin: 4px 0 22px; }
+.nm-fact { display: flex; flex-direction: column; gap: 2px; }
+.nm-fact .k { font-family: var(--font-heading); font-size: 0.64rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted); }
+.nm-fact .v { font-size: 1.02rem; font-weight: 700; color: var(--text-bright); }
+.nm-fact .v.gold { color: var(--gold); }
+
+/* ====== 3 matchs ZYB de la semaine ====== */
+.zyb-week { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 22px; }
+.wk-card { position: relative; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 20px 18px; transition: all var(--transition); overflow: hidden; }
+.wk-card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--border); }
+.wk-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+.wk-card.is-next { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+.wk-card.is-next::before { background: linear-gradient(180deg, var(--gold), var(--cyan)); }
+.wk-card.is-live { border-color: var(--red); box-shadow: 0 0 0 1px var(--red); }
+.wk-card.is-live::before { background: var(--red); }
+.wk-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+.wk-jour { font-family: var(--font-heading); font-size: 0.68rem; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
+.wk-badge { font-size: 0.62rem; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; padding: 3px 9px; border-radius: 30px; border: 1px solid var(--border); color: var(--text-muted); }
+.wk-badge.next { color: var(--gold); border-color: var(--gold); }
+.wk-badge.live { color: #fff; background: var(--red); border-color: var(--red); }
+.wk-badge.done { color: var(--text-muted); }
+.wk-opp { font-size: 1.28rem; font-weight: 800; color: var(--text-bright); line-height: 1.2; margin-bottom: 2px; }
+.wk-opp .vs { color: var(--text-muted); font-weight: 600; font-size: .9rem; margin-right: 6px; }
+.wk-when { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 4px; }
+.wk-when strong { color: var(--text); }
+.wk-side { font-size: 0.76rem; color: var(--text-muted); }
+.wk-link { display: inline-block; margin-top: 10px; font-size: 0.8rem; font-weight: 600; color: var(--cyan); }
+
+/* ====== Grille complète LFL (journées) ====== */
+.lfl-day { margin-top: 26px; }
+.lfl-day h3 { font-family: var(--font-heading); font-size: 0.95rem; letter-spacing: 1px; color: var(--text-bright); margin-bottom: 12px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.lfl-day h3 .d { color: var(--text-muted); font-family: var(--font-main); font-size: .82rem; font-weight: 400; letter-spacing: 0; }
+.fx-table { width: 100%; border-collapse: collapse; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.fx-table tr { border-bottom: 1px solid var(--border); }
+.fx-table tr:last-child { border-bottom: 0; }
+.fx-table tr.zyb-row { background: rgba(200, 155, 60, 0.08); }
+.fx-table td { padding: 11px 14px; font-size: 0.92rem; vertical-align: middle; }
+.fx-time { color: var(--gold); font-weight: 700; white-space: nowrap; width: 74px; font-variant-numeric: tabular-nums; }
+.fx-match { color: var(--text); }
+.fx-match .home, .fx-match .away { font-weight: 600; }
+.fx-match .zyb { color: var(--gold); font-weight: 800; }
+.fx-match .vs { color: var(--text-muted); margin: 0 8px; font-size: .82rem; }
+.fx-tag { text-align: right; white-space: nowrap; }
+.fx-tag .zyb-pill { font-size: 0.6rem; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); border-radius: 30px; padding: 2px 8px; }
+@media (max-width: 620px) {
+  .fx-table td { padding: 9px 10px; font-size: 0.84rem; }
+  .fx-match .vs { margin: 0 4px; }
+  .fx-tag { display: none; }
+}
+
 @media (max-width: 768px) {
   .next-match { padding: 26px 22px; }
   .nm-title { font-size: 1.35rem; }
