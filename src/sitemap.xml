@@ -124,6 +124,13 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
+  <!-- Défaite J1 vs Karmine Corp Blue (21 juillet 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-karmine-corp-blue-defaite-j1-summer-2026/</loc>
+    <lastmod>2026-07-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <!-- Mercato Summer 2026 : Adam, Saken, Nisqy coach (7 juin 2026) -->
   <url>
     <loc>https://teamzyb-esport.lol/blog/mercato-adam-saken-nisqy-coach-summer-2026/</loc>
