@@ -1634,6 +1634,20 @@ a.team-tag:hover { border-color: var(--gold); color: var(--gold); background: va
 
 .info-card:hover { border-color: var(--gold); transform: translateY(-3px); }
 
+/* ====== Hub LFL : rosters des équipes ====== */
+.lfl-rosters { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-top: 22px; }
+.roster-team { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; transition: border-color var(--transition); }
+.roster-team:hover { border-color: var(--gold); }
+.roster-team.zyb { border-color: var(--gold); background: rgba(200, 155, 60, 0.06); }
+.roster-team h4 { margin: 0 0 10px; font-size: 1rem; font-family: var(--font-heading); }
+.roster-team h4 a { color: var(--text-bright); }
+.roster-team h4 a:hover { color: var(--gold); }
+.roster-players { display: flex; flex-wrap: wrap; gap: 6px; }
+.roster-players .rp { font-size: 0.8rem; background: rgba(255,255,255,.03); border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px; color: var(--text); white-space: nowrap; }
+.roster-players .rp b { color: var(--text-bright); font-weight: 700; }
+.roster-players .rp .r { color: var(--text-muted); font-size: 0.7rem; margin-left: 3px; }
+.roster-coach { margin-top: 10px; font-size: 0.78rem; color: var(--text-muted); }
+
 /* ====== Résultats : sélecteur de split + panneaux ====== */
 .split-switcher { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 34px; }
 .split-switcher label { font-family: var(--font-heading); font-size: 0.78rem; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); }
