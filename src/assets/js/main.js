@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
     team: { name: 'ZYB Esport', tag: 'ZYB', league: 'LFL Summer 2026', wins: 0, losses: 0 },
     players: [
       { ign: 'Adam', name: 'Adam Maanane', role: 'Top', twitch: 'ricadam_lol', nationality: 'FR' },
-      { ign: 'Manaty', name: 'Stéphane Dimier', role: 'Jungle', twitch: 'manatylol', nationality: 'FR' },
+      { ign: 'Nisqy', name: 'Yasin Dincer', role: 'Jungle (intérim)', twitch: 'nisqyy', twitter: 'Nisqy', nationality: 'BE' },
       { ign: 'Saken', name: 'Lucas Fayard', role: 'Mid', twitch: 'saken_lol', nationality: 'FR' },
       { ign: 'Jezu', name: 'Jean Massol', role: 'ADC', twitch: 'jezu_lol', twitter: 'Jezu_lol', nationality: 'FR' },
       { ign: 'Riippp', name: 'Arnaud Mesmin', role: 'Support', twitter: 'Riippp3', nationality: 'FR' },
@@ -104,7 +104,6 @@ document.addEventListener('DOMContentLoaded', () => {
     var STREAMERS = [
       { name: 'Nisqy', ch: 'nisqyy' },
       { name: 'Adam', ch: 'ricadam_lol' },
-      { name: 'Manaty', ch: 'manatylol' },
       { name: 'Saken', ch: 'saken_lol' },
       { name: 'Jezu', ch: 'jezu_lol' },
       { name: 'ZYB', ch: 'zyblol' },
