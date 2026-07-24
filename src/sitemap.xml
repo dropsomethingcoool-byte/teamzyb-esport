@@ -124,6 +124,20 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
+  <!-- Bilan semaine 1 LFL Summer (24 juillet 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/bilan-semaine-1-lfl-summer-2026-zyb/</loc>
+    <lastmod>2026-07-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Défaite J3 vs Solary (23 juillet 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-solary-defaite-j3-summer-2026/</loc>
+    <lastmod>2026-07-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <!-- Défaite J2 vs Skillcamp (22 juillet 2026) -->
   <url>
     <loc>https://teamzyb-esport.lol/blog/zyb-vs-skillcamp-defaite-j2-summer-2026/</loc>
