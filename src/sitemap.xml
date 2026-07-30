@@ -124,6 +124,20 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
+  <!-- Bilan semaine 2 LFL Summer (30 juillet 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/bilan-semaine-2-lfl-summer-2026-zyb/</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Défaite J6 vs Galions (30 juillet 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-vs-galions-defaite-j6-summer-2026/</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <!-- 2e victoire J5 vs TLN Pirates (29 juillet 2026) -->
   <url>
     <loc>https://teamzyb-esport.lol/blog/zyb-vs-tln-pirates-victoire-j5-summer-2026/</loc>
