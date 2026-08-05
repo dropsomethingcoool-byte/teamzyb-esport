@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Calendrier ZYB Esport : prochain match & où regarder en direct | ZYB Esport"
-description: "Le calendrier de ZYB Esport : prochain match, dates, horaires (heure de Paris) et adversaires de la semaine, avec le lien pour regarder chaque match en direct. vs Karmine Corp Blue, vs Skillcamp, vs Solary."
+description: "Le calendrier de ZYB Esport : prochain match, dates, horaires (heure de Paris) et adversaires de la semaine, avec le lien pour regarder chaque match en direct. Dernière semaine du Summer Split : vs Joblife, vs Ici Japon Corp., vs Vitality.Bee."
 navActive: "calendrier"
 canonical: "https://teamzyb-esport.lol/calendrier/"
 ogTitle: "Calendrier ZYB Esport — prochain match & diffusion"
@@ -20,7 +20,7 @@ schema: >
         "name": "Quand a lieu le prochain match de ZYB en LFL Summer 2026 ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "ZYB a terminé sa semaine 2 le jeudi 30 juillet 2026 (défaite 0-1 contre Galions), après deux victoires contre Esprit Shōnen et TLN Pirates. Le calendrier officiel de la semaine 3 n'est pas encore publié : les prochaines affiches, dates et horaires (heure de Paris, CEST) apparaîtront en haut de cette page dès leur annonce. Tous les matchs sont diffusés en direct sur la chaîne Twitch officielle de la LFL (OTP)."
+          "text": "ZYB dispute les deux derniers matchs de sa phase régulière lors de la semaine 3 : le mercredi 5 août 2026 à 21h00 contre Ici Japon Corp., puis le jeudi 6 août 2026 à 22h00 contre Vitality.Bee (heure de Paris, CEST). Ces deux affiches sont des confrontations directes pour la qualification en playoffs. Tous les matchs sont diffusés en direct sur la chaîne Twitch officielle de la LFL (OTP)."
         }
       },
       {
@@ -61,7 +61,7 @@ schema: >
 
 <section class="section hero-mini">
   <div class="container">
-    <span class="freshness"><span class="dot"></span>Page vérifiée le <span id="freshness-date">20 juillet 2026</span></span>
+    <span class="freshness"><span class="dot"></span>Page vérifiée le <span id="freshness-date">5 août 2026</span></span>
     <h1 class="section-title" style="margin-bottom:0;">Calendrier <span class="gold">ZYB Esport</span></h1>
     <p class="section-subtitle">Le <strong>calendrier de ZYB Esport</strong> : prochain match, dates, horaires (heure de Paris) et adversaires de la semaine, avec le lien pour <strong>regarder chaque match en direct</strong>. Le programme complet de la journée est aussi affiché autour des affiches de ZYB.</p>
     <p class="section-subtitle" style="margin-top:14px;">Page mise à jour à chaque journée. Pour tout savoir sur la compétition — les 10 équipes, le classement et le format — direction la page <a href="/lfl/">LFL Summer 2026</a>.</p>
@@ -71,20 +71,23 @@ schema: >
 <section class="section" style="padding-top:0;">
   <div class="container">
 
-    <!-- ====== PROCHAIN MATCH (semaine 2 terminée, semaine 3 non publiée) ====== -->
-    <div class="next-match fade-in" id="next-match">
+    <!-- ====== PROCHAIN MATCH (semaine 3 = dernière semaine de phase régulière) ====== -->
+    <div class="next-match fade-in" id="next-match"
+         data-m1="2026-08-04T19:50:00+02:00" data-o1="Joblife" data-l1="/lfl/joblife-lol/" data-s1="Domicile"
+         data-m2="2026-08-05T21:00:00+02:00" data-o2="Ici Japon Corp." data-l2="/lfl/ici-japon-corp-lol/" data-s2="Domicile"
+         data-m3="2026-08-06T22:00:00+02:00" data-o3="Vitality.Bee" data-l3="/lfl/vitality-bee-lol/" data-s3="Domicile">
       <div class="nm-top">
-        <span class="nm-label">◆ Prochains matchs ZYB</span>
-        <span class="status-pill offline" id="nm-status"><span class="live-dot"></span>Semaine 2 terminée</span>
+        <span class="nm-label">◆ Prochain match ZYB</span>
+        <span class="status-pill offline" id="nm-status"><span class="live-dot"></span>À venir</span>
       </div>
-      <h2 class="nm-title">Semaine 3 <span class="gold">à venir</span></h2>
+      <h2 class="nm-title">ZYB <span class="gold">vs <span id="nm-opp">Ici Japon Corp.</span></span></h2>
       <div class="nm-facts">
-        <div class="nm-fact"><span class="k">Dernier match</span><span class="v">J6 · 0-1 vs Galions</span></div>
-        <div class="nm-fact"><span class="k">Bilan semaine 2</span><span class="v gold">2 V – 1 D</span></div>
-        <div class="nm-fact"><span class="k">Classement</span><span class="v">9<sup>e</sup> · 2-4</span></div>
-        <div class="nm-fact"><span class="k">Semaine 3</span><span class="v">Affiches à confirmer</span></div>
+        <div class="nm-fact"><span class="k">Jour</span><span class="v" id="nm-day">Mercredi 5 août</span></div>
+        <div class="nm-fact"><span class="k">Heure</span><span class="v gold" id="nm-time">21h00 <small style="font-weight:400;color:var(--text-muted);">heure de Paris</small></span></div>
+        <div class="nm-fact"><span class="k">Compétition</span><span class="v">LFL Summer 2026 · J<span id="nm-jour">8</span></span></div>
+        <div class="nm-fact"><span class="k">Format</span><span class="v">BO1 · <span id="nm-side">Domicile</span></span></div>
       </div>
-      <p class="nm-desc">ZYB vient de signer sa meilleure semaine du split (2-1). Le calendrier officiel de la semaine 3 n'est pas encore publié : les affiches, horaires et le lien pour regarder en direct apparaîtront ici dès leur annonce. <a href="/blog/bilan-semaine-2-lfl-summer-2026-zyb/" style="color:var(--cyan);">Lire le bilan de la semaine 2 →</a></p>
+      <p class="nm-desc"><strong>Dernière semaine de phase régulière</strong>, et les deux derniers adversaires de ZYB sont précisément les deux équipes à dépasser pour viser le top 8 : Ici Japon Corp. (8<sup>e</sup>, 3-4) puis Vitality.Bee (7<sup>e</sup>, 3-4). Deux confrontations directes, deux BO1. <a id="nm-link" href="/lfl/ici-japon-corp-lol/" style="color:var(--cyan);">En savoir plus sur l'adversaire →</a></p>
       <div class="nm-actions">
         <a href="https://www.twitch.tv/otplol_" target="_blank" rel="noopener" class="btn-primary">📺 Regarder en direct (OTP)</a>
         <div class="social-btns">
@@ -95,66 +98,66 @@ schema: >
     </div>
 
     <!-- ====== 3 MATCHS ZYB DE LA SEMAINE ====== -->
-    <h2 class="section-title fade-in" style="margin-top:55px;">Les <span class="gold">3 matchs de ZYB</span> — semaine 2</h2>
-    <p class="section-subtitle fade-in">Semaine 2 (journées 4 à 6) du LFL Summer Split 2026, désormais terminée : <strong>2 victoires, 1 défaite</strong>. Toutes les heures sont données en heure de Paris (CEST).</p>
+    <h2 class="section-title fade-in" style="margin-top:55px;">Les <span class="gold">3 matchs de ZYB</span> — semaine 3</h2>
+    <p class="section-subtitle fade-in">Semaine 3 (journées 7 à 9) du LFL Summer Split 2026 : la <strong>dernière semaine de la phase régulière</strong>. Toutes les heures sont données en heure de Paris (CEST).</p>
     <div class="zyb-week">
-      <div class="wk-card fade-in" data-start="2026-07-28T19:00:00+02:00">
-        <div class="wk-head"><span class="wk-jour">Journée 4</span><span class="wk-badge"></span></div>
-        <div class="wk-opp"><span class="vs">vs</span>Esprit Shōnen</div>
-        <div class="wk-when"><strong>Mardi 28 juillet</strong> · 19h00</div>
-        <div class="wk-result win">Victoire 1-0</div>
-        <a class="wk-link" href="/blog/zyb-vs-esprit-shonen-victoire-j4-summer-2026/">Lire le recap →</a>
-      </div>
-      <div class="wk-card fade-in" data-start="2026-07-29T18:00:00+02:00">
-        <div class="wk-head"><span class="wk-jour">Journée 5</span><span class="wk-badge"></span></div>
-        <div class="wk-opp"><span class="vs">vs</span>TLN Pirates</div>
-        <div class="wk-when"><strong>Mercredi 29 juillet</strong> · 18h00</div>
-        <div class="wk-result win">Victoire 1-0</div>
-        <a class="wk-link" href="/blog/zyb-vs-tln-pirates-victoire-j5-summer-2026/">Lire le recap →</a>
-      </div>
-      <div class="wk-card fade-in" data-start="2026-07-30T21:00:00+02:00">
-        <div class="wk-head"><span class="wk-jour">Journée 6</span><span class="wk-badge"></span></div>
-        <div class="wk-opp"><span class="vs">vs</span>Galions</div>
-        <div class="wk-when"><strong>Jeudi 30 juillet</strong> · 21h00</div>
+      <div class="wk-card fade-in" data-start="2026-08-04T19:50:00+02:00">
+        <div class="wk-head"><span class="wk-jour">Journée 7</span><span class="wk-badge"></span></div>
+        <div class="wk-opp"><span class="vs">vs</span>Joblife</div>
+        <div class="wk-when"><strong>Mardi 4 août</strong> · 19h50</div>
         <div class="wk-result loss">Défaite 0-1</div>
-        <a class="wk-link" href="/blog/zyb-vs-galions-defaite-j6-summer-2026/">Lire le recap →</a>
+        <a class="wk-link" href="/blog/zyb-vs-joblife-defaite-j7-summer-2026/">Lire le recap →</a>
+      </div>
+      <div class="wk-card fade-in" data-start="2026-08-05T21:00:00+02:00">
+        <div class="wk-head"><span class="wk-jour">Journée 8</span><span class="wk-badge"></span></div>
+        <div class="wk-opp"><span class="vs">vs</span>Ici Japon Corp.</div>
+        <div class="wk-when"><strong>Mercredi 5 août</strong> · 21h00</div>
+        <div class="wk-side">Domicile · BO1</div>
+        <a class="wk-link" href="/lfl/ici-japon-corp-lol/">Fiche Ici Japon Corp. →</a>
+      </div>
+      <div class="wk-card fade-in" data-start="2026-08-06T22:00:00+02:00">
+        <div class="wk-head"><span class="wk-jour">Journée 9</span><span class="wk-badge"></span></div>
+        <div class="wk-opp"><span class="vs">vs</span>Vitality.Bee</div>
+        <div class="wk-when"><strong>Jeudi 6 août</strong> · 22h00</div>
+        <div class="wk-side">Domicile · BO1</div>
+        <a class="wk-link" href="/lfl/vitality-bee-lol/">Fiche Vitality.Bee →</a>
       </div>
     </div>
 
     <!-- ====== GRILLE COMPLÈTE LFL — 3 JOURNÉES ====== -->
-    <h2 class="section-title fade-in" style="margin-top:60px;">Programme complet <span class="gold">LFL Summer</span> — semaine 2</h2>
-    <p class="section-subtitle fade-in">Les 15 matchs des journées 4, 5 et 6 (semaine 2, terminée). Les affiches de ZYB sont surlignées. Le programme de la semaine 3 sera ajouté dès sa publication.</p>
+    <h2 class="section-title fade-in" style="margin-top:60px;">Programme complet <span class="gold">LFL Summer</span> — semaine 3</h2>
+    <p class="section-subtitle fade-in">Les 15 matchs des journées 7, 8 et 9 — les <strong>trois dernières journées de la phase régulière</strong>. Les affiches de ZYB sont surlignées.</p>
 
     <div class="lfl-day fade-in">
-      <h3>Journée 4 <span class="d">— Mardi 28 juillet 2026 · Résultats</span></h3>
+      <h3>Journée 7 <span class="d">— Mardi 4 août 2026 · Résultats</span></h3>
       <table class="fx-table">
-        <tr><td class="fx-time">18h05</td><td class="fx-match"><span class="home win">Skillcamp</span><span class="fx-score">1-0</span><span class="away">TLN Pirates</span></td><td class="fx-tag"></td></tr>
-        <tr class="zyb-row"><td class="fx-time">19h00</td><td class="fx-match"><span class="home zyb">ZYB Esport</span><span class="fx-score">1-0</span><span class="away">Esprit Shōnen</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
-        <tr><td class="fx-time">20h00</td><td class="fx-match"><span class="home win">Karmine Corp Blue</span><span class="fx-score">1-0</span><span class="away">Galions</span></td><td class="fx-tag"></td></tr>
-        <tr><td class="fx-time">20h50</td><td class="fx-match"><span class="home win">Joblife</span><span class="fx-score">1-0</span><span class="away">Vitality.Bee</span></td><td class="fx-tag"></td></tr>
-        <tr><td class="fx-time">21h50</td><td class="fx-match"><span class="home win">Solary</span><span class="fx-score">1-0</span><span class="away">Ici Japon Corp.</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home">Ici Japon Corp.</span><span class="fx-score">0-1</span><span class="away win">Skillcamp</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">18h50</td><td class="fx-match"><span class="home win">Galions</span><span class="fx-score">1-0</span><span class="away">Esprit Shōnen</span></td><td class="fx-tag"></td></tr>
+        <tr class="zyb-row"><td class="fx-time">19h50</td><td class="fx-match"><span class="home zyb">ZYB Esport</span><span class="fx-score">0-1</span><span class="away win">Joblife</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
+        <tr><td class="fx-time">21h10</td><td class="fx-match"><span class="home win">TLN Pirates</span><span class="fx-score">1-0</span><span class="away">Solary</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">22h00</td><td class="fx-match"><span class="home win">Karmine Corp Blue</span><span class="fx-score">1-0</span><span class="away">Vitality.Bee</span></td><td class="fx-tag"></td></tr>
       </table>
     </div>
 
     <div class="lfl-day fade-in">
-      <h3>Journée 5 <span class="d">— Mercredi 29 juillet 2026 · Résultats</span></h3>
+      <h3>Journée 8 <span class="d">— Mercredi 5 août 2026 · Programme</span></h3>
       <table class="fx-table">
-        <tr class="zyb-row"><td class="fx-time">18h00</td><td class="fx-match"><span class="home">TLN Pirates</span><span class="fx-score">0-1</span><span class="away zyb win">ZYB Esport</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
-        <tr><td class="fx-time">19h10</td><td class="fx-match"><span class="home win">Ici Japon Corp.</span><span class="fx-score">1-0</span><span class="away">Vitality.Bee</span></td><td class="fx-tag"></td></tr>
-        <tr><td class="fx-time">20h05</td><td class="fx-match"><span class="home win">Solary</span><span class="fx-score">1-0</span><span class="away">Esprit Shōnen</span></td><td class="fx-tag"></td></tr>
-        <tr><td class="fx-time">21h00</td><td class="fx-match"><span class="home win">Karmine Corp Blue</span><span class="fx-score">1-0</span><span class="away">Joblife</span></td><td class="fx-tag"></td></tr>
-        <tr><td class="fx-time">22h00</td><td class="fx-match"><span class="home win">Galions</span><span class="fx-score">1-0</span><span class="away">Skillcamp</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home">TLN Pirates</span><span class="fx-score">vs</span><span class="away">Galions</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">19h00</td><td class="fx-match"><span class="home">Esprit Shōnen</span><span class="fx-score">vs</span><span class="away">Joblife</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">20h00</td><td class="fx-match"><span class="home">Karmine Corp Blue</span><span class="fx-score">vs</span><span class="away">Solary</span></td><td class="fx-tag"></td></tr>
+        <tr class="zyb-row"><td class="fx-time">21h00</td><td class="fx-match"><span class="home zyb">ZYB Esport</span><span class="fx-score">vs</span><span class="away">Ici Japon Corp.</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
+        <tr><td class="fx-time">22h00</td><td class="fx-match"><span class="home">Vitality.Bee</span><span class="fx-score">vs</span><span class="away">Skillcamp</span></td><td class="fx-tag"></td></tr>
       </table>
     </div>
 
     <div class="lfl-day fade-in">
-      <h3>Journée 6 <span class="d">— Jeudi 30 juillet 2026 · Résultats</span></h3>
+      <h3>Journée 9 <span class="d">— Jeudi 6 août 2026 · Dernière journée</span></h3>
       <table class="fx-table">
-        <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home">Karmine Corp Blue</span><span class="fx-score">0-1</span><span class="away win">Ici Japon Corp.</span></td><td class="fx-tag"></td></tr>
-        <tr><td class="fx-time">18h50</td><td class="fx-match"><span class="home">Solary</span><span class="fx-score">0-1</span><span class="away win">Vitality.Bee</span></td><td class="fx-tag"></td></tr>
-        <tr><td class="fx-time">19h50</td><td class="fx-match"><span class="home">Joblife</span><span class="fx-score">0-1</span><span class="away win">Skillcamp</span></td><td class="fx-tag"></td></tr>
-        <tr class="zyb-row"><td class="fx-time">21h00</td><td class="fx-match"><span class="home zyb">ZYB Esport</span><span class="fx-score">0-1</span><span class="away win">Galions</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
-        <tr><td class="fx-time">21h45</td><td class="fx-match"><span class="home win">TLN Pirates</span><span class="fx-score">1-0</span><span class="away">Esprit Shōnen</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home">Ici Japon Corp.</span><span class="fx-score">vs</span><span class="away">Esprit Shōnen</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">19h00</td><td class="fx-match"><span class="home">Karmine Corp Blue</span><span class="fx-score">vs</span><span class="away">Skillcamp</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">20h00</td><td class="fx-match"><span class="home">TLN Pirates</span><span class="fx-score">vs</span><span class="away">Joblife</span></td><td class="fx-tag"></td></tr>
+        <tr><td class="fx-time">21h00</td><td class="fx-match"><span class="home">Solary</span><span class="fx-score">vs</span><span class="away">Galions</span></td><td class="fx-tag"></td></tr>
+        <tr class="zyb-row"><td class="fx-time">22h00</td><td class="fx-match"><span class="home zyb">ZYB Esport</span><span class="fx-score">vs</span><span class="away">Vitality.Bee</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
       </table>
     </div>
     <p class="section-subtitle" style="margin-top:20px;">Calendrier officiel susceptible d'évoluer (report, avancement). Source : diffusions LFL sur <a href="https://www.twitch.tv/otplol_" target="_blank" rel="noopener">OTP</a>.</p>
@@ -241,7 +244,7 @@ schema: >
     <div class="faq-list">
       <div class="faq-item fade-in">
         <h3>Quand a lieu le prochain match de ZYB en LFL Summer 2026 ?</h3>
-        <p>ZYB a bouclé sa semaine 2 le <strong>jeudi 30 juillet</strong> (défaite 0-1 contre Galions), après deux victoires contre Esprit Shōnen et TLN Pirates. Le calendrier de la semaine 3 n'est pas encore publié : le prochain match à venir s'affiche toujours en haut de cette page dès qu'il est connu. Pour être prévenu·e : suivre <a href="https://x.com/ZYB_Esport" target="_blank" rel="noopener">@ZYB_Esport</a>.</p>
+        <p>Deux matchs restent au programme, et ce sont les <strong>deux derniers de la phase régulière</strong> : <strong>mercredi 5 août à 21h00 contre Ici Japon Corp.</strong>, puis <strong>jeudi 6 août à 22h00 contre Vitality.Bee</strong> (heure de Paris). Le prochain match à venir s'affiche toujours en haut de cette page. Pour être prévenu·e : suivre <a href="https://x.com/ZYB_Esport" target="_blank" rel="noopener">@ZYB_Esport</a>.</p>
       </div>
       <div class="faq-item fade-in">
         <h3>Où regarder les matchs de ZYB en direct ?</h3>
@@ -262,10 +265,11 @@ schema: >
     </div>
 
     <!-- ====== HUB de rétention ====== -->
-    <h2 class="section-title fade-in" style="margin-top:65px;">En attendant <span class="gold">le coup d'envoi</span></h2>
-    <p class="section-subtitle fade-in">Tout ce qu'il faut savoir sur ZYB avant le début du Summer Split.</p>
+    <h2 class="section-title fade-in" style="margin-top:65px;">Avant <span class="gold">le coup d'envoi</span></h2>
+    <p class="section-subtitle fade-in">Tout ce qu'il faut savoir sur ZYB avant les deux derniers matchs de la phase régulière.</p>
     <div class="related-grid">
-      <a href="/blog/preview-summer-split-2026-zyb/" class="related-card"><div class="related-category">Preview</div><div class="related-title">Objectifs & roster : la saison 2 de ZYB décryptée</div></a>
+      <a href="/blog/zyb-vs-joblife-defaite-j7-summer-2026/" class="related-card"><div class="related-category">Recap</div><div class="related-title">J7 : ZYB s'incline 0-1 face à Joblife</div></a>
+      <a href="/resultats/" class="related-card"><div class="related-category">Classement</div><div class="related-title">Le classement LFL Summer après la journée 7</div></a>
       <a href="/mercato-lfl-summer-2026/" class="related-card"><div class="related-category">Mercato</div><div class="related-title">Adam & Saken arrivent, Nisqy passe coach</div></a>
       <a href="/equipe/" class="related-card"><div class="related-category">Roster</div><div class="related-title">Les fiches des 5 joueurs du Summer Split</div></a>
       <a href="/blog/bilan-spring-2026-zyb-esport/" class="related-card"><div class="related-category">Bilan</div><div class="related-title">Retour sur le Spring Split 2026 de ZYB</div></a>
