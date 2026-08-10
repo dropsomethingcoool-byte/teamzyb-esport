@@ -124,6 +124,20 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
+  <!-- Bilan de saison : ZYB 9e, pas de playoffs (7 août 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/zyb-non-qualifie-playoffs-bilan-summer-2026/</loc>
+    <lastmod>2026-08-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <!-- Bilan semaine 3 LFL Summer (7 août 2026) -->
+  <url>
+    <loc>https://teamzyb-esport.lol/blog/bilan-semaine-3-lfl-summer-2026-zyb/</loc>
+    <lastmod>2026-08-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
   <!-- Défaite J7 vs Joblife (4 août 2026) -->
   <url>
     <loc>https://teamzyb-esport.lol/blog/zyb-vs-joblife-defaite-j7-summer-2026/</loc>
