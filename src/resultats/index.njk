@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "Résultats & Classement LFL Summer 2026 - ZYB Esport"
-description: "Classement final de la phase régulière LFL Summer 2026 et résultats match par match de ZYB Esport (9e, 2-7). Archives des splits précédents (Spring 2026) accessibles via le sélecteur."
+description: "Résultats de ZYB Esport : Up & Down LFL 2027 (défaite 2-3 vs Project Conquerors), classement final du LFL Summer 2026 (9e, 2-7) et bracket complet des playoffs remportés par les Galions. Archives Spring 2026 via le sélecteur."
 navActive: "resultats"
 canonical: "https://teamzyb-esport.lol/resultats/"
 ogTitle: "Résultats & Classement LFL Summer 2026 - ZYB Esport"
@@ -26,7 +26,7 @@ schema: >
       "name": "LFL"
     },
     "startDate": "2026-07-21",
-    "endDate": "2026-08-06",
+    "endDate": "2026-08-31",
     "eventStatus": "https://schema.org/EventScheduled"
   }
 ---
@@ -35,7 +35,7 @@ schema: >
   <div class="page-header">
     <div class="container">
       <h1>Résultats & <span class="text-gold">Classement</span></h1>
-      <p>LFL Summer Split 2026 — Phase régulière terminée</p>
+      <p>Up &amp; Down LFL 2027 et LFL Summer Split 2026 — saison terminée pour ZYB</p>
     </div>
   </div>
 
@@ -47,18 +47,98 @@ schema: >
         <label for="split-select">Voir les résultats du split&nbsp;:</label>
         <div class="split-select-wrap">
           <select id="split-select" class="split-select" aria-label="Choisir un split">
-            <option value="summer-2026" selected>LFL Summer 2026 — phase régulière terminée</option>
+            <option value="up-down-2027" selected>Up &amp; Down LFL 2027 — septembre 2026</option>
+            <option value="summer-2026">LFL Summer 2026 — saison complète</option>
             <option value="spring-2026">LFL Spring 2026 — archives</option>
           </select>
         </div>
       </div>
 
-      <!-- ================= PANNEAU SUMMER 2026 (en cours) ================= -->
-      <div class="split-panel" data-split="summer-2026">
+      <!-- ================= PANNEAU UP & DOWN LFL 2027 ================= -->
+      <div class="split-panel" data-split="up-down-2027">
 
         <div class="update-banner fade-in" style="border-color: var(--red, #E84057); background: rgba(232, 64, 87, 0.08);">
-          🏁 <strong>Phase régulière terminée</strong> (Journée 9, 6 août) &bull; <strong>ZYB termine 9<sup>e</sup> avec 2 victoires – 7 défaites</strong> et n'est <strong>pas qualifié pour les playoffs</strong> (top 8). &mdash; <a href="/blog/zyb-non-qualifie-playoffs-bilan-summer-2026/" style="color: var(--cyan);">Lire le bilan de la saison →</a>
+          🔻 <strong>ZYB éliminé des Up &amp; Down</strong> &bull; défaite <strong>2-3 contre Project Conquerors</strong> le jeudi 10 septembre, en BO5 &bull; tournoi à élimination directe : la saison 2026 de ZYB s'arrête là. &mdash; <a href="/blog/up-down-lfl-2027-zyb-project-conquerors/" style="color: var(--cyan);">Le récit du match →</a>
         </div>
+
+        <h2 class="section-title fade-in" style="margin-top:20px;">Up &amp; Down <span class="text-gold">LFL 2027</span></h2>
+        <p style="text-align: center; color: var(--text-muted); margin-bottom: 20px;">Du <strong>9 au 16 septembre 2026</strong> : cinq équipes, élimination directe, toutes les séries en <strong>BO5</strong>, <strong>une place en LFL 2027</strong> à la clé. Esprit Shōnen, seule équipe à place permanente engagée, est exempte jusqu'à la finale. &mdash; <a href="/blog/up-down-lfl-2027-zyb-project-conquerors/" style="color: var(--cyan);">Le tournoi expliqué →</a></p>
+
+        <div class="lfl-day fade-in">
+          <h3>Premier tour <span class="d">— résultats</span></h3>
+          <table class="fx-table">
+            <tr><td class="fx-time">Premier tour</td><td class="fx-match"><span class="home win">Skillcamp</span><span class="fx-score">3-0</span><span class="away">Caldya Esport</span></td><td class="fx-tag">BO5</td></tr>
+            <tr class="zyb-row"><td class="fx-time">Jeu. 10/09</td><td class="fx-match"><span class="home zyb">ZYB Esport</span><span class="fx-score">2-3</span><span class="away win">Project Conquerors</span></td><td class="fx-tag"><span class="zyb-pill">ZYB</span></td></tr>
+          </table>
+        </div>
+
+        <div class="lfl-day fade-in">
+          <h3>La suite <span class="d">— sans ZYB</span></h3>
+          <table class="fx-table">
+            <tr><td class="fx-time">Mar. 15/09<br>18h00</td><td class="fx-match"><span class="home">Skillcamp</span><span class="fx-score">vs</span><span class="away">Project Conquerors</span></td><td class="fx-tag">Deuxième tour</td></tr>
+            <tr><td class="fx-time">Mer. 16/09<br>18h00</td><td class="fx-match"><span class="home">Esprit Shōnen</span><span class="fx-score">vs</span><span class="away">Vainqueur 2<sup>e</sup> tour</span></td><td class="fx-tag">Finale · place LFL 2027</td></tr>
+          </table>
+        </div>
+
+        <p style="text-align:center; color: var(--text-muted); margin-top:20px;">Diffusion en direct sur <a href="https://www.twitch.tv/otplol_" target="_blank" rel="noopener">OTP</a>. Le <a href="/calendrier/">calendrier</a> reprend le programme complet.</p>
+      </div>
+
+      <!-- ================= PANNEAU SUMMER 2026 (saison complète) ================= -->
+      <div class="split-panel" data-split="summer-2026" hidden>
+
+        <div class="update-banner fade-in" style="border-color: var(--red, #E84057); background: rgba(232, 64, 87, 0.08);">
+          🏁 <strong>Phase régulière terminée pour ZYB</strong> (Journée 9, 6 août) &bull; <strong>9<sup>e</sup> avec 2 victoires – 7 défaites</strong>, <strong>pas de playoffs</strong> (top 8). &bull; 🏆 <strong>Les Galions sont champions de France</strong>, vainqueurs 3-1 de TLN Pirates le 2 septembre. &mdash; <a href="/blog/zyb-non-qualifie-playoffs-bilan-summer-2026/" style="color: var(--cyan);">Bilan ZYB →</a> &bull; <a href="/blog/playoffs-lfl-summer-2026-bracket-resultats/" style="color: var(--cyan);">Le bracket des playoffs →</a>
+        </div>
+
+
+        <!-- ================= PLAYOFFS LFL SUMMER 2026 (sans ZYB) ================= -->
+        <h2 class="section-title fade-in" style="margin-top:20px;">Playoffs <span class="text-gold">LFL Summer 2026</span></h2>
+        <p style="text-align: center; color: var(--text-muted); margin-bottom: 20px;">Les <strong>8 premiers</strong> de la phase régulière, en <strong>double élimination</strong> (BO3 puis BO5 sur les finales). ZYB (9<sup>e</sup>) et Esprit Shōnen (10<sup>e</sup>) n'étaient pas qualifiés. &mdash; <a href="/blog/playoffs-lfl-summer-2026-bracket-resultats/" style="color: var(--cyan);">Le bracket expliqué en détail →</a></p>
+
+        <div class="lfl-day fade-in">
+          <h3>Les finales <span class="d">— du 26 août au 2 septembre</span></h3>
+          <table class="fx-table">
+            <tr><td class="fx-time">Mer. 26/08</td><td class="fx-match"><span class="home win">Galions</span><span class="fx-score">3-0</span><span class="away">TLN Pirates</span></td><td class="fx-tag">Finale upper bracket</td></tr>
+            <tr><td class="fx-time">Jeu. 27/08</td><td class="fx-match"><span class="home win">Karmine Corp Blue</span><span class="fx-score">3-0</span><span class="away">Skillcamp</span></td><td class="fx-tag">Skillcamp 4<sup>e</sup></td></tr>
+            <tr><td class="fx-time">Fin août</td><td class="fx-match"><span class="home win">TLN Pirates</span><span class="fx-score">vict.</span><span class="away">Karmine Corp Blue</span></td><td class="fx-tag">Finale lower · KCB 3<sup>e</sup></td></tr>
+            <tr><td class="fx-time">Mer. 02/09</td><td class="fx-match"><span class="home win">Galions</span><span class="fx-score">3-1</span><span class="away">TLN Pirates</span></td><td class="fx-tag">🏆 Champion de France</td></tr>
+          </table>
+        </div>
+
+        <div class="lfl-day fade-in">
+          <h3>Tour 2 du lower bracket <span class="d">— Jeudi 20 août 2026</span></h3>
+          <table class="fx-table">
+            <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home win">Karmine Corp Blue</span><span class="fx-score">2-0</span><span class="away">Ici Japon Corp.</span></td><td class="fx-tag">IJC éliminé</td></tr>
+            <tr><td class="fx-time">20h00</td><td class="fx-match"><span class="home">Solary</span><span class="fx-score">1-2</span><span class="away win">Skillcamp</span></td><td class="fx-tag">Solary éliminé</td></tr>
+          </table>
+        </div>
+
+        <div class="lfl-day fade-in">
+          <h3>Tour 1 du lower bracket <span class="d">— Mercredi 19 août 2026</span></h3>
+          <table class="fx-table">
+            <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home win">Ici Japon Corp.</span><span class="fx-score">2-0</span><span class="away">Vitality.Bee</span></td><td class="fx-tag">Vitality.Bee éliminé</td></tr>
+            <tr><td class="fx-time">21h00</td><td class="fx-match"><span class="home win">Skillcamp</span><span class="fx-score">2-0</span><span class="away">Joblife</span></td><td class="fx-tag">Joblife éliminé</td></tr>
+          </table>
+        </div>
+
+        <div class="lfl-day fade-in">
+          <h3>Demi-finales de l'upper bracket <span class="d">— Mardi 18 août 2026</span></h3>
+          <table class="fx-table">
+            <tr><td class="fx-time">18h00</td><td class="fx-match"><span class="home">Solary</span><span class="fx-score">0-2</span><span class="away win">TLN Pirates</span></td><td class="fx-tag"></td></tr>
+            <tr><td class="fx-time">20h45</td><td class="fx-match"><span class="home win">Galions</span><span class="fx-score">2-0</span><span class="away">Karmine Corp Blue</span></td><td class="fx-tag"></td></tr>
+          </table>
+        </div>
+
+        <div class="lfl-day fade-in">
+          <h3>Tour 1 de l'upper bracket <span class="d">— 12 et 13 août 2026</span></h3>
+          <table class="fx-table">
+            <tr><td class="fx-time">Mer. 18h00</td><td class="fx-match"><span class="home">Ici Japon Corp.</span><span class="fx-score">0-2</span><span class="away win">TLN Pirates</span></td><td class="fx-tag"></td></tr>
+            <tr><td class="fx-time">Mer. 20h05</td><td class="fx-match"><span class="home win">Galions</span><span class="fx-score">2-0</span><span class="away">Joblife</span></td><td class="fx-tag"></td></tr>
+            <tr><td class="fx-time">Jeu. 18h00</td><td class="fx-match"><span class="home">Skillcamp</span><span class="fx-score">0-2</span><span class="away win">Karmine Corp Blue</span></td><td class="fx-tag"></td></tr>
+            <tr><td class="fx-time">Jeu. 20h05</td><td class="fx-match"><span class="home win">Solary</span><span class="fx-score">2-1</span><span class="away">Vitality.Bee</span></td><td class="fx-tag"></td></tr>
+          </table>
+        </div>
+        <p style="text-align: center; color: var(--text-muted); margin-top: 15px; font-size: 0.9rem;">Séries en BO3, diffusion sur la <a href="https://www.twitch.tv/otplol_" target="_blank" rel="noopener">chaîne officielle LFL (OTP)</a>. Déjà éliminés : Vitality.Bee et Joblife (7<sup>e</sup>-8<sup>e</sup>), Ici Japon Corp. et Solary (5<sup>e</sup>-6<sup>e</sup>).</p>
 
         <h2 class="section-title fade-in">Classement final <span class="text-gold">LFL Summer 2026</span></h2>
         <p style="text-align: center; color: var(--text-muted); margin-bottom: 10px;">Phase régulière terminée après la <strong>Journée 9</strong> &bull; 10 équipes en round robin simple (BO1) &bull; <strong>Top 8 qualifiés en playoffs</strong> &bull; Top places → EMEA Masters Summer (septembre)</p>
@@ -68,20 +148,20 @@ schema: >
               <tr><th>#</th><th>Équipe</th><th>V</th><th>D</th><th>Ratio</th></tr>
             </thead>
             <tbody>
-              <tr><td class="rank">1</td><td><div class="team-cell"><div class="team-logo-sm">SLY</div><a href="/lfl/solary-lol/">Solary</a></div></td><td class="wins">6</td><td class="losses">3</td><td>67%</td></tr>
-              <tr><td class="rank">2</td><td><div class="team-cell"><div class="team-logo-sm">GL</div><a href="/lfl/galions-lol/">Galions</a></div></td><td class="wins">6</td><td class="losses">3</td><td>67%</td></tr>
+              <tr><td class="rank">1</td><td><div class="team-cell"><div class="team-logo-sm">GL</div><a href="/lfl/galions-lol/">Galions</a></div></td><td class="wins">6</td><td class="losses">3</td><td>67%</td></tr>
+              <tr><td class="rank">2</td><td><div class="team-cell"><div class="team-logo-sm">SLY</div><a href="/lfl/solary-lol/">Solary</a></div></td><td class="wins">6</td><td class="losses">3</td><td>67%</td></tr>
               <tr><td class="rank">3</td><td><div class="team-cell"><div class="team-logo-sm">SK</div><a href="/lfl/skillcamp-lol/">Skillcamp</a></div></td><td class="wins">6</td><td class="losses">3</td><td>67%</td></tr>
-              <tr><td class="rank">4</td><td><div class="team-cell"><div class="team-logo-sm">VB</div><a href="/lfl/vitality-bee-lol/">Vitality.Bee</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
-              <tr><td class="rank">5</td><td><div class="team-cell"><div class="team-logo-sm">KCB</div><a href="/lfl/karmine-corp-blue-lol/">Karmine Corp Blue</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
-              <tr><td class="rank">6</td><td><div class="team-cell"><div class="team-logo-sm">IJC</div><a href="/lfl/ici-japon-corp-lol/">Ici Japon Corp.</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
-              <tr><td class="rank">7</td><td><div class="team-cell"><div class="team-logo-sm">JL</div><a href="/lfl/joblife-lol/">Joblife</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
-              <tr><td class="rank">8</td><td><div class="team-cell"><div class="team-logo-sm">TLN</div><a href="/lfl/tln-pirates-lol/">TLN Pirates</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
+              <tr><td class="rank">4</td><td><div class="team-cell"><div class="team-logo-sm">TLN</div><a href="/lfl/tln-pirates-lol/">TLN Pirates</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
+              <tr><td class="rank">5</td><td><div class="team-cell"><div class="team-logo-sm">IJC</div><a href="/lfl/ici-japon-corp-lol/">Ici Japon Corp.</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
+              <tr><td class="rank">6</td><td><div class="team-cell"><div class="team-logo-sm">KCB</div><a href="/lfl/karmine-corp-blue-lol/">Karmine Corp Blue</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
+              <tr><td class="rank">7</td><td><div class="team-cell"><div class="team-logo-sm">VB</div><a href="/lfl/vitality-bee-lol/">Vitality.Bee</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
+              <tr><td class="rank">8</td><td><div class="team-cell"><div class="team-logo-sm">JL</div><a href="/lfl/joblife-lol/">Joblife</a></div></td><td class="wins">5</td><td class="losses">4</td><td>56%</td></tr>
               <tr class="highlight"><td class="rank">9</td><td><div class="team-cell"><div class="team-logo-sm zyb-logo"><img src="/assets/images/zyb-logo.webp" alt="ZYB"></div><strong>ZYB Esport</strong></div></td><td class="wins">2</td><td class="losses">7</td><td>22%</td></tr>
               <tr><td class="rank">10</td><td><div class="team-cell"><div class="team-logo-sm">ES</div><a href="/lfl/esprit-shonen-lol/">Esprit Shōnen</a></div></td><td class="wins">0</td><td class="losses">9</td><td>0%</td></tr>
             </tbody>
           </table>
         </div>
-        <p style="text-align: center; color: var(--text-muted); margin-top: 15px; font-size: 0.9rem;">Classement final de la phase régulière, après la Journée 9 (6 août 2026). Trois équipes terminent en tête à 6-3 (Solary, Galions, Skillcamp), cinq autres à 5-4 : les <strong>huit premières sont qualifiées pour les playoffs</strong>. <strong>ZYB termine 9<sup>e</sup> à 2-7</strong> et manque la qualification, devant Esprit Shōnen (0-9). Les égalités sont départagées selon les règles officielles de la LFL. <a href="/blog/zyb-non-qualifie-playoffs-bilan-summer-2026/" style="color: var(--cyan);">Lire le bilan de la saison →</a></p>
+        <p style="text-align: center; color: var(--text-muted); margin-top: 15px; font-size: 0.9rem;">Classement final de la phase régulière, après la Journée 9 (6 août 2026). Trois équipes terminent en tête à 6-3 (Solary, Galions, Skillcamp), cinq autres à 5-4 : les <strong>huit premières sont qualifiées pour les playoffs</strong>. <strong>ZYB termine 9<sup>e</sup> à 2-7</strong> et manque la qualification, devant Esprit Shōnen (0-9). L'ordre reprend le seeding retenu pour les playoffs, les égalités étant départagées selon les règles officielles de la LFL. <a href="/blog/zyb-non-qualifie-playoffs-bilan-summer-2026/" style="color: var(--cyan);">Lire le bilan de la saison →</a></p>
 
         <h3 class="section-title fade-in" style="margin-top: 50px; font-size: 1.4rem;">Résultats <span class="text-gold">Journée 9</span></h3>
         <p style="text-align: center; color: var(--text-muted); margin-bottom: 20px; font-size: 0.9rem;">Jeudi 6 août 2026 &bull; BO1 &bull; dernière journée de la phase régulière</p>
