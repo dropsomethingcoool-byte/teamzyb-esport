@@ -1757,14 +1757,14 @@ a.team-tag:hover { border-color: var(--gold); color: var(--gold); background: va
 .live-bar {
   position: fixed; top: 70px; left: 0; right: 0; z-index: 900;
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  padding: 8px 16px; background: linear-gradient(90deg, #2a0d12, #1a1a2e);
-  border-bottom: 1px solid var(--red);
-  box-shadow: 0 4px 18px rgba(0,0,0,.45); animation: fadeInDown 0.4s ease;
+  padding: 8px 16px; background: linear-gradient(90deg, #1b1030, #140a24);
+  border-bottom: 1px solid rgba(145, 70, 255, 0.5);
+  box-shadow: 0 4px 18px rgba(0,0,0,.5), 0 0 26px rgba(145, 70, 255, 0.22); animation: fadeInDown 0.4s ease;
 }
 body.has-live-bar { padding-top: 44px; }
 .live-bar-inner { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 0.82rem; }
-.live-bar-inner strong { font-family: var(--font-heading); color: var(--red); letter-spacing: 1.5px; font-size: 0.78rem; }
-.live-bar-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--red); box-shadow: 0 0 8px var(--red); animation: pulse 1.3s infinite; display: inline-block; }
+.live-bar-inner strong { font-family: var(--font-heading); color: #c7a4ff; letter-spacing: 1.5px; font-size: 0.78rem; text-shadow: 0 0 14px rgba(145, 70, 255, 0.6); }
+.live-bar-dot { width: 9px; height: 9px; border-radius: 50%; background: #a970ff; box-shadow: 0 0 10px #a970ff; animation: pulse 1.3s infinite; display: inline-block; }
 .live-chip {
   display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
   padding: 5px 13px; border-radius: 30px; border: 1px solid var(--border);
