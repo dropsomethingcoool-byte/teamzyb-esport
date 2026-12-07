@@ -23,6 +23,9 @@ socket.getaddrinfo = _getaddrinfo_v4
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "_site")
 
+from zyb_env import load as _load_env
+_load_env()
+
 
 def load_env():
     env = dict(os.environ)

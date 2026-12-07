@@ -31,6 +31,9 @@ ZYB_NAMES = ("ZYB Esport", "ZYB")
 DS_URL = "https://api.deepseek.com/chat/completions"
 DS_MODEL = os.environ.get("DEEPSEEK_MODEL", "deepseek-chat")
 
+from zyb_env import load as _load_env
+_load_env()
+
 
 def load_live():
     return json.load(open(DATA, encoding="utf-8"))
