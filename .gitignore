@@ -1,3 +1,7 @@
 node_modules/
 _site/
 .DS_Store
+# Données générées par les scripts d'automatisation (reconstruites à chaque run)
+data/lfl_live.json
+__pycache__/
+*.pyc
