@@ -354,6 +354,62 @@ def add_sitemap(slug, today):
         f.write(txt)
 
 
+GIT_REPO = "dropsomethingcoool-byte/teamzyb-esport.git"
+GIT_NAME = "Charles Ploteau"
+GIT_EMAIL = "charlesploteau@users.noreply.github.com"
+
+
+def _github_token():
+    """Lit le token GitHub (compte dropsomethingcoool-byte) depuis le profil esport-lol."""
+    for p in [
+        "/Users/charlesploteau/.hermes/profiles/esport-lol/home/.config/gh/hosts.yml",
+    ]:
+        if os.path.exists(p):
+            try:
+                for line in open(p, encoding="utf-8"):
+                    m = re.match(r"\s*oauth_token:\s*(\S+)", line)
+                    if m:
+                        return m.group(1)
+            except Exception:
+                pass
+    return None
+
+
+def git_sync(slug):
+    """Commit + push les fichiers générés. Best-effort : ne fait jamais échouer le flux."""
+    files = [f"src/blog/{slug}/", "src/blog/index.njk", "src/sitemap.xml"]
+    try:
+        subprocess.run(["git", "add"] + files, cwd=ROOT,
+                       capture_output=True, text=True)
+        chk = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
+        if chk.returncode != 0:  # il y a du changement à committer
+            r = subprocess.run(
+                ["git", "-c", f"user.name={GIT_NAME}", "-c", f"user.email={GIT_EMAIL}",
+                 "commit", "-m", f"Actu du jour : {slug}"],
+                cwd=ROOT, capture_output=True, text=True)
+            if r.returncode not in (0, 1):
+                print("[git] commit échoué : " + (r.stderr or "")[-300:])
+                return
+    except Exception as e:
+        print("[git] commit échoué : %s" % e)
+        return
+
+    token = _github_token()
+    if not token:
+        print("[git] push ignoré (token GitHub introuvable)")
+        return
+    url = f"https://x-access-token:{token}@github.com/{GIT_REPO}"
+    try:
+        r = subprocess.run(["git", "push", url, "main"], cwd=ROOT,
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            print("[git] commité + poussé sur GitHub")
+        else:
+            print("[git] push échoué : " + (r.stderr or "")[-300:].replace(token, "<REDACTED>"))
+    except Exception as e:
+        print("[git] push échoué : %s" % e)
+
+
 def main():
     dry = "--dry-run" in sys.argv
     now = now_paris()
@@ -394,6 +450,8 @@ def main():
 
     subprocess.run([sys.executable, os.path.join(SCRIPTS, "deploy_zyb.py")],
                    cwd=ROOT, check=False)
+
+    git_sync(slug)
 
 
 if __name__ == "__main__":
