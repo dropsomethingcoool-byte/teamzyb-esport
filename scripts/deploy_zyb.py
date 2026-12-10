@@ -82,6 +82,11 @@ def main():
     ftp.connect(host, 21, timeout=30)
     ftp.login(user, pw)
     ftp.set_pasv(True)
+    # Timeout par opération (upload) : évite un pend si la connexion FTP se fige.
+    try:
+        ftp.sock.settimeout(30)
+    except Exception:
+        pass
     try:
         ftp.cwd(f"/{path}")
     except Exception:

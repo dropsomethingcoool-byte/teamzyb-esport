@@ -91,7 +91,7 @@ def fetch_rss(query):
     url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(query) +
            "&hl=fr&gl=FR&ceid=FR:fr")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=12) as r:
         return r.read()
 
 
@@ -189,7 +189,7 @@ def deepseek_article(items):
                  "Authorization": f"Bearer {key}"},
     )
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=40) as r:
             d = json.loads(r.read().decode())
         content = d["choices"][0]["message"]["content"]
         m = re.search(r"\{.*\}", content, re.S)
@@ -359,6 +359,14 @@ GIT_NAME = "Charles Ploteau"
 GIT_EMAIL = "charlesploteau@users.noreply.github.com"
 
 
+def _git_env():
+    """Env pour git sans invite interactive (évite un pend en cas de creds manquantes)."""
+    env = dict(os.environ)
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    env["GIT_SSH_COMMAND"] = "ssh -o BatchMode=yes -o ConnectTimeout=10"
+    return env
+
+
 def _github_token():
     """Lit le token GitHub (compte dropsomethingcoool-byte) depuis le profil esport-lol."""
     for p in [
@@ -376,20 +384,25 @@ def _github_token():
 
 
 def git_sync(slug):
-    """Commit + push les fichiers générés. Best-effort : ne fait jamais échouer le flux."""
+    """Commit + push les fichiers générés. Best-effort : ne fait jamais échouer le flux.
+    Toutes les commandes git ont un timeout court pour ne pas faire dépasser le cron (120s)."""
     files = [f"src/blog/{slug}/", "src/blog/index.njk", "src/sitemap.xml"]
     try:
-        subprocess.run(["git", "add"] + files, cwd=ROOT,
-                       capture_output=True, text=True)
-        chk = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
+        subprocess.run(["git", "add"] + files, cwd=ROOT, capture_output=True,
+                       text=True, env=_git_env(), timeout=20)
+        chk = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT,
+                             env=_git_env(), timeout=20)
         if chk.returncode != 0:  # il y a du changement à committer
             r = subprocess.run(
                 ["git", "-c", f"user.name={GIT_NAME}", "-c", f"user.email={GIT_EMAIL}",
                  "commit", "-m", f"Actu du jour : {slug}"],
-                cwd=ROOT, capture_output=True, text=True)
+                cwd=ROOT, capture_output=True, text=True, env=_git_env(), timeout=30)
             if r.returncode not in (0, 1):
                 print("[git] commit échoué : " + (r.stderr or "")[-300:])
                 return
+    except subprocess.TimeoutExpired:
+        print("[git] commit ignoré (timeout)")
+        return
     except Exception as e:
         print("[git] commit échoué : %s" % e)
         return
@@ -401,11 +414,13 @@ def git_sync(slug):
     url = f"https://x-access-token:{token}@github.com/{GIT_REPO}"
     try:
         r = subprocess.run(["git", "push", url, "main"], cwd=ROOT,
-                           capture_output=True, text=True)
+                           capture_output=True, text=True, env=_git_env(), timeout=25)
         if r.returncode == 0:
             print("[git] commité + poussé sur GitHub")
         else:
             print("[git] push échoué : " + (r.stderr or "")[-300:].replace(token, "<REDACTED>"))
+    except subprocess.TimeoutExpired:
+        print("[git] push ignoré (timeout — repo GitHub à resynchroniser plus tard)")
     except Exception as e:
         print("[git] push échoué : %s" % e)
 
@@ -448,8 +463,11 @@ def main():
     print(f"  titre: {article_title}")
     print(f"  actus: {len(art['items'])}")
 
-    subprocess.run([sys.executable, os.path.join(SCRIPTS, "deploy_zyb.py")],
-                   cwd=ROOT, check=False)
+    try:
+        subprocess.run([sys.executable, os.path.join(SCRIPTS, "deploy_zyb.py")],
+                       cwd=ROOT, check=False, timeout=75)
+    except subprocess.TimeoutExpired:
+        print("[deploy] timeout 75s — déploiement FTP interrompu")
 
     git_sync(slug)
 
